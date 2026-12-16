@@ -1,0 +1,364 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="100%" height="100%">
+  <defs>
+    
+    <g id="mouse-white">
+      
+      <path fill="none" stroke="#9C7CF2" stroke-width="4.5" stroke-linecap="round" d="M 16 14 C 30 18, 42 8, 36 -6 C 32 -14, 42 -20, 48 -12" />
+      <path fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" d="M 16 14 C 30 18, 42 8, 36 -6 C 32 -14, 42 -20, 48 -12" />
+      
+      <circle cx="4" cy="-22" r="14" fill="#FFFFFF" stroke="#9C7CF2" stroke-width="2" />
+      <circle cx="4" cy="-22" r="8" fill="#F8A8EA" />
+      
+      <path fill="#FFFFFF" stroke="#9C7CF2" stroke-width="2" stroke-linejoin="round" d="M -16 -6
+               C -24 -12, -34 -6, -34 2
+               C -34 10, -24 12, -16 12
+               C -18 22, -10 32, 4 32
+               C 18 32, 24 20, 18 8
+               C 14 -2, 2 -8, -16 -6 Z" />
+      
+      <ellipse cx="-16" cy="18" rx="6" ry="3.5" transform="rotate(-25 -16 18)" fill="#FFFFFF" stroke="#9C7CF2" stroke-width="1.8" />
+      <ellipse cx="4" cy="32" rx="7" ry="3.5" fill="#FFFFFF" stroke="#9C7CF2" stroke-width="1.8" />
+      
+      <circle cx="14" cy="-16" r="15" fill="#FFFFFF" stroke="#9C7CF2" stroke-width="2" />
+      <path d="M 10 -22 C 16 -24, 21 -18, 18 -12" fill="none" stroke="#F8A8EA" stroke-width="2.5" stroke-linecap="round" />
+      
+      <path d="M -22 -2 Q -18 2, -14 -2" fill="none" stroke="#9C7CF2" stroke-width="1.8" stroke-linecap="round" />
+      <circle cx="-34" cy="1" r="2.8" fill="#F8A8EA" />
+      
+      <path d="M -30 4 L -40 2 M -30 7 L -39 10" stroke="#9C7CF2" stroke-width="1.5" stroke-linecap="round" />
+    </g>
+
+    
+    <g id="mouse-pink">
+      
+      <path fill="none" stroke="#A65ED9" stroke-width="4.5" stroke-linecap="round" d="M -16 14 C -30 18, -42 8, -36 -6 C -32 -14, -42 -20, -48 -12" />
+      <path fill="none" stroke="#F88CE8" stroke-width="2.2" stroke-linecap="round" d="M -16 14 C -30 18, -42 8, -36 -6 C -32 -14, -42 -20, -48 -12" />
+      
+      <circle cx="-4" cy="-22" r="14" fill="#F88CE8" stroke="#A65ED9" stroke-width="2" />
+      
+      <path fill="#F88CE8" stroke="#A65ED9" stroke-width="2" stroke-linejoin="round" d="M 16 -6
+               C 24 -12, 34 -6, 34 2
+               C 34 10, 24 12, 16 12
+               C 18 22, 10 32, -4 32
+               C -18 32, -24 20, -18 8
+               C -14 -2, -2 -8, 16 -6 Z" />
+      
+      <ellipse cx="16" cy="18" rx="6" ry="3.5" transform="rotate(25 16 18)" fill="#F88CE8" stroke="#A65ED9" stroke-width="1.8" />
+      <ellipse cx="-4" cy="32" rx="7" ry="3.5" fill="#F88CE8" stroke="#A65ED9" stroke-width="1.8" />
+      
+      <circle cx="-14" cy="-16" r="15" fill="#F88CE8" stroke="#A65ED9" stroke-width="2" />
+      <path d="M -10 -22 C -16 -24, -21 -18, -18 -12" fill="none" stroke="#FFC2F5" stroke-width="2.5" stroke-linecap="round" />
+      
+      <path d="M 22 -2 Q 18 2, 14 -2" fill="none" stroke="#A65ED9" stroke-width="1.8" stroke-linecap="round" />
+      <circle cx="34" cy="1" r="2.8" fill="#A65ED9" />
+      
+      <path d="M 30 4 L 40 2 M 30 7 L 39 10" stroke="#A65ED9" stroke-width="1.5" stroke-linecap="round" />
+    </g>
+
+    
+    <g id="clock-yellow">
+      
+      <line x1="-26" y1="36" x2="-34" y2="48" stroke="#E0A52B" stroke-width="5" stroke-linecap="round" />
+      <line x1="26" y1="36" x2="34" y2="48" stroke="#E0A52B" stroke-width="5" stroke-linecap="round" />
+      
+      <rect x="-4" y="-56" width="8" height="10" rx="3" fill="#FCE374" stroke="#E0A52B" stroke-width="2" />
+      <circle cx="0" cy="-58" r="6" fill="#FCE374" stroke="#E0A52B" stroke-width="2" />
+      
+      <path fill="#FCB6C6" stroke="#E07C94" stroke-width="2" stroke-linejoin="round" d="M -42 -28 C -52 -42, -32 -58, -16 -46 Z" />
+      <path fill="#FCB6C6" stroke="#E07C94" stroke-width="2" stroke-linejoin="round" d="M 42 -28 C 52 -42, 32 -58, 16 -46 Z" />
+      
+      <circle cx="0" cy="0" r="46" fill="#FCE374" stroke="#E0A52B" stroke-width="2.2" />
+      
+      <circle cx="0" cy="0" r="35" fill="#FFF9F5" stroke="#E0A52B" stroke-width="1.8" />
+      
+      <g fill="#FCB6C6" stroke="#E07C94" stroke-width="1.2">
+        <circle cx="0" cy="-27" r="2.6" />
+        <circle cx="27" cy="0" r="2.6" />
+        <circle cx="0" cy="27" r="2.6" />
+        <circle cx="-27" cy="0" r="2.6" />
+      </g>
+      <g stroke="#E07C94" stroke-width="1.5" stroke-linecap="round">
+        <line x1="13" y1="-23" x2="15" y2="-26" />
+        <line x1="23" y1="-13" x2="26" y2="-15" />
+        <line x1="23" y1="13" x2="26" y2="15" />
+        <line x1="13" y1="23" x2="15" y2="26" />
+        <line x1="-13" y1="23" x2="-15" y2="26" />
+        <line x1="-23" y1="13" x2="-26" y2="15" />
+        <line x1="-23" y1="-13" x2="-26" y2="-15" />
+        <line x1="-13" y1="-23" x2="-15" y2="-26" />
+      </g>
+      
+      <line x1="0" y1="0" x2="20" y2="-10" stroke="#E0A52B" stroke-width="4.5" stroke-linecap="round" />
+      <line x1="0" y1="0" x2="20" y2="-10" stroke="#FCE374" stroke-width="2" stroke-linecap="round" />
+      <line x1="0" y1="0" x2="12" y2="14" stroke="#E0A52B" stroke-width="4.5" stroke-linecap="round" />
+      <line x1="0" y1="0" x2="12" y2="14" stroke="#FCE374" stroke-width="2" stroke-linecap="round" />
+      
+      <circle cx="0" cy="0" r="4" fill="#FCE374" stroke="#E0A52B" stroke-width="1.8" />
+    </g>
+
+    
+    <g id="clock-peach">
+      
+      <line x1="-18" y1="25" x2="-23" y2="33" stroke="#E08868" stroke-width="3.8" stroke-linecap="round" />
+      <line x1="18" y1="25" x2="23" y2="33" stroke="#E08868" stroke-width="3.8" stroke-linecap="round" />
+      
+      <circle cx="0" cy="-40" r="4.2" fill="#FCC2A8" stroke="#E08868" stroke-width="1.6" />
+      
+      <path fill="#FCB6C6" stroke="#E07C94" stroke-width="1.6" stroke-linejoin="round" d="M -29 -19 C -36 -29, -22 -40, -11 -32 Z" />
+      <path fill="#FCB6C6" stroke="#E07C94" stroke-width="1.6" stroke-linejoin="round" d="M 29 -19 C 36 -29, 22 -40, 11 -32 Z" />
+      
+      <circle cx="0" cy="0" r="32" fill="#FCC2A8" stroke="#E08868" stroke-width="2" />
+      
+      <circle cx="0" cy="0" r="24" fill="#FFF9F5" stroke="#E08868" stroke-width="1.5" />
+      
+      <g fill="#FCB6C6" stroke="#E07C94" stroke-width="1">
+        <circle cx="0" cy="-18" r="2" />
+        <circle cx="18" cy="0" r="2" />
+        <circle cx="0" cy="18" r="2" />
+        <circle cx="-18" cy="0" r="2" />
+      </g>
+      
+      <line x1="0" y1="0" x2="3" y2="-15" stroke="#E08868" stroke-width="3.5" stroke-linecap="round" />
+      <line x1="0" y1="0" x2="12" y2="2" stroke="#E08868" stroke-width="3.5" stroke-linecap="round" />
+      <circle cx="0" cy="0" r="3" fill="#FCC2A8" stroke="#E08868" stroke-width="1.5" />
+    </g>
+
+    
+    
+    <g id="num-6">
+      <path fill="#F88CE8" stroke="#A65ED9" stroke-width="2" stroke-linejoin="round" d="M 10 -22
+               C -6 -24, -18 -10, -18 6
+               C -18 20, -8 28, 4 28
+               C 16 28, 22 18, 20 8
+               C 18 -2, 6 -4, -4 2
+               C -4 -6, 2 -12, 12 -12
+               C 18 -12, 18 -21, 10 -22 Z
+               M 2 8
+               C 7 8, 10 12, 9 16
+               C 8 20, 2 21, -2 18
+               C -6 15, -4 8, 2 8 Z" />
+    </g>
+
+    
+    <g id="num-7">
+      <path fill="#FFFFFF" stroke="#8094E8" stroke-width="2" stroke-linejoin="round" d="M -14 -18 L 14 -18 L 14 -10 L -2 18 L -11 13 L 2 -9 L -14 -9 Z" />
+    </g>
+
+    
+    <g id="num-1">
+      <path fill="#FFFFFF" stroke="#8094E8" stroke-width="2" stroke-linejoin="round" d="M -10 -12 L 2 -20 L 9 -20 L 9 20 L 0 20 L 0 -9 L -7 -5 Z" />
+    </g>
+
+    
+    <g id="num-2">
+      <path fill="#FFFFFF" stroke="#8094E8" stroke-width="2" stroke-linejoin="round" d="M -14 -8
+               C -14 -18, -4 -24, 6 -22
+               C 16 -20, 20 -10, 14 -1
+               C 10 5, 2 10, -3 14
+               L 16 14
+               L 16 23
+               L -16 23
+               L -16 15
+               C -8 8, 2 2, 5 -4
+               C 7 -8, 5 -13, 0 -13
+               C -4 -13, -6 -9, -6 -6 Z" />
+    </g>
+
+    
+    <g id="num-9">
+      <path fill="#FFFFFF" stroke="#8094E8" stroke-width="2" stroke-linejoin="round" d="M -4 -16
+               C -12 -16, -16 -9, -15 -2
+               C -14 5, -6 7, 2 3
+               C 2 8, -2 12, -9 12
+               C -14 12, -14 19, -8 19
+               C 4 20, 13 10, 13 -2
+               C 13 -12, 6 -16, -4 -16 Z
+               M -2 -9
+               C 2 -9, 4 -6, 3 -3
+               C 2 0, -2 1, -5 -1
+               C -8 -3, -6 -9, -2 -9 Z" />
+    </g>
+
+    
+    <g id="num-8">
+      <path fill="#FCE374" stroke="#E0A52B" stroke-width="2" stroke-linejoin="round" d="M 0 -24
+               C -10 -24, -16 -17, -14 -9
+               C -13 -5, -10 -2, -7 -1
+               C -12 2, -16 7, -15 14
+               C -14 22, -6 26, 2 26
+               C 10 26, 17 20, 16 12
+               C 15 6, 12 2, 7 0
+               C 11 -2, 14 -6, 13 -12
+               C 12 -19, 6 -24, 0 -24 Z
+               M 0 -16
+               C 4 -16, 6 -13, 5 -9
+               C 4 -6, -2 -6, -4 -9
+               C -6 -12, -3 -16, 0 -16 Z
+               M 1 5
+               C 5 5, 8 9, 7 13
+               C 6 17, -2 18, -5 14
+               C -7 10, -4 5, 1 5 Z" />
+    </g>
+
+    
+    <g id="num-3">
+      <path fill="#FCE374" stroke="#E0A52B" stroke-width="2" stroke-linejoin="round" d="M -12 -16
+               C -6 -24, 8 -24, 14 -16
+               C 18 -10, 15 -3, 9 0
+               C 16 3, 19 11, 14 18
+               C 8 25, -7 25, -14 18
+               C -18 14, -12 8, -7 12
+               C -3 15, 4 15, 6 11
+               C 8 7, 4 4, -2 4
+               L -4 -3
+               C 2 -3, 6 -6, 5 -10
+               C 4 -14, -2 -14, -6 -10
+               C -10 -7, -16 -11, -12 -16 Z" />
+    </g>
+  </defs>
+
+  
+  
+  <rect x="0" y="0" width="1120" height="620" fill="#21E1FF" />
+
+  
+  <path fill="#19D3FA" d="M 0 385
+           C 145 340, 275 425, 435 415
+           C 595 405, 725 335, 895 345
+           C 1015 352, 1075 378, 1120 372
+           L 1120 620 L 0 620 Z" />
+
+  
+  <path fill="#14C4F5" d="M 0 535
+           C 165 495, 305 585, 485 575
+           C 665 565, 795 495, 965 502
+           C 1040 506, 1085 524, 1120 518
+           L 1120 620 L 0 620 Z" />
+
+  
+  <g fill="#FFFFFF" opacity="0.95">
+    <circle cx="12" cy="34" r="7" />
+    <circle cx="164" cy="24" r="6" />
+    <circle cx="268" cy="22" r="4" />
+    <circle cx="376" cy="14" r="7.5" />
+    <circle cx="412" cy="34" r="7" />
+    <circle cx="564" cy="24" r="6" />
+    <circle cx="668" cy="22" r="4" />
+    <circle cx="776" cy="14" r="7.5" />
+    <circle cx="812" cy="34" r="7" />
+    <circle cx="964" cy="24" r="6" />
+    <circle cx="1068" cy="22" r="4" />
+
+    <circle cx="238" cy="108" r="6.5" />
+    <circle cx="638" cy="108" r="6.5" />
+    <circle cx="1038" cy="108" r="6.5" />
+
+    <circle cx="106" cy="236" r="6" />
+    <circle cx="364" cy="192" r="5" />
+    <circle cx="382" cy="184" r="6.5" />
+    <circle cx="506" cy="236" r="6" />
+    <circle cx="764" cy="192" r="5" />
+    <circle cx="782" cy="184" r="6.5" />
+    <circle cx="906" cy="236" r="6" />
+
+    <circle cx="118" cy="314" r="6.5" />
+    <circle cx="136" cy="318" r="3.5" />
+    <circle cx="246" cy="312" r="6.5" />
+    <circle cx="264" cy="296" r="4.5" />
+    <circle cx="424" cy="348" r="5.5" />
+    <circle cx="436" cy="332" r="8" />
+    <circle cx="518" cy="314" r="6.5" />
+    <circle cx="536" cy="318" r="3.5" />
+    <circle cx="646" cy="312" r="6.5" />
+    <circle cx="664" cy="296" r="4.5" />
+    <circle cx="824" cy="348" r="5.5" />
+    <circle cx="836" cy="332" r="8" />
+    <circle cx="918" cy="314" r="6.5" />
+    <circle cx="936" cy="318" r="3.5" />
+    <circle cx="1046" cy="312" r="6.5" />
+    <circle cx="1064" cy="296" r="4.5" />
+
+    <circle cx="154" cy="426" r="7.5" />
+    <circle cx="374" cy="462" r="8" />
+    <circle cx="412" cy="442" r="6" />
+    <circle cx="554" cy="426" r="7.5" />
+    <circle cx="774" cy="462" r="8" />
+    <circle cx="812" cy="442" r="6" />
+    <circle cx="954" cy="426" r="7.5" />
+
+    <circle cx="12" cy="518" r="6.5" />
+    <circle cx="164" cy="508" r="6" />
+    <circle cx="268" cy="506" r="4" />
+    <circle cx="376" cy="498" r="7.5" />
+    <circle cx="412" cy="518" r="6.5" />
+    <circle cx="564" cy="508" r="6" />
+    <circle cx="668" cy="506" r="4" />
+    <circle cx="776" cy="498" r="7.5" />
+    <circle cx="812" cy="518" r="6.5" />
+    <circle cx="964" cy="508" r="6" />
+    <circle cx="1068" cy="506" r="4" />
+  </g>
+
+  
+  <use href="#mouse-white" transform="translate(64, 72) rotate(-14)" />
+  <use href="#num-6" transform="translate(194, 62) rotate(12)" />
+  <use href="#num-7" transform="translate(292, 32) rotate(-28)" />
+  <use href="#mouse-pink" transform="translate(328, 114) rotate(18)" />
+
+  <use href="#mouse-white" transform="translate(464, 72) rotate(-14)" />
+  <use href="#num-6" transform="translate(594, 62) rotate(12)" />
+  <use href="#num-7" transform="translate(692, 32) rotate(-28)" />
+  <use href="#mouse-pink" transform="translate(728, 114) rotate(18)" />
+
+  <use href="#mouse-white" transform="translate(864, 72) rotate(-14)" />
+  <use href="#num-6" transform="translate(994, 62) rotate(12)" />
+  <use href="#num-7" transform="translate(1092, 32) rotate(-28)" />
+  <use href="#mouse-pink" transform="translate(1128, 114) rotate(18)" />
+
+  
+  <use href="#num-1" transform="translate(118, 168) rotate(22)" />
+  <use href="#num-2" transform="translate(46, 246) rotate(-18)" />
+  <use href="#clock-yellow" transform="translate(198, 242) rotate(8)" />
+  <use href="#num-9" transform="translate(302, 224) rotate(18)" />
+  <use href="#num-8" transform="translate(364, 272) rotate(-12)" />
+
+  <use href="#num-1" transform="translate(518, 168) rotate(22)" />
+  <use href="#num-2" transform="translate(446, 246) rotate(-18)" />
+  <use href="#clock-yellow" transform="translate(598, 242) rotate(8)" />
+  <use href="#num-9" transform="translate(702, 224) rotate(18)" />
+  <use href="#num-8" transform="translate(764, 272) rotate(-12)" />
+
+  <use href="#num-1" transform="translate(918, 168) rotate(22)" />
+  <use href="#num-2" transform="translate(846, 246) rotate(-18)" />
+  <use href="#clock-yellow" transform="translate(998, 242) rotate(8)" />
+  <use href="#num-9" transform="translate(1102, 224) rotate(18)" />
+
+  
+  <use href="#mouse-pink" transform="translate(84, 404) rotate(14)" />
+  <use href="#num-3" transform="translate(204, 416) rotate(8)" />
+  <use href="#clock-peach" transform="translate(310, 404) rotate(-16)" />
+
+  <use href="#mouse-pink" transform="translate(484, 404) rotate(14)" />
+  <use href="#num-3" transform="translate(604, 416) rotate(8)" />
+  <use href="#clock-peach" transform="translate(710, 404) rotate(-16)" />
+
+  <use href="#mouse-pink" transform="translate(884, 404) rotate(14)" />
+  <use href="#num-3" transform="translate(1004, 416) rotate(8)" />
+  <use href="#clock-peach" transform="translate(1110, 404) rotate(-16)" />
+
+  
+  <use href="#mouse-white" transform="translate(64, 576) rotate(-14)" />
+  <use href="#num-6" transform="translate(194, 566) rotate(12)" />
+  <use href="#num-7" transform="translate(292, 536) rotate(-28)" />
+  <use href="#mouse-pink" transform="translate(328, 614) rotate(18)" />
+
+  <use href="#mouse-white" transform="translate(464, 576) rotate(-14)" />
+  <use href="#num-6" transform="translate(594, 566) rotate(12)" />
+  <use href="#num-7" transform="translate(692, 536) rotate(-28)" />
+  <use href="#mouse-pink" transform="translate(728, 614) rotate(18)" />
+
+  <use href="#mouse-white" transform="translate(864, 576) rotate(-14)" />
+  <use href="#num-6" transform="translate(994, 566) rotate(12)" />
+  <use href="#num-7" transform="translate(1092, 536) rotate(-28)" />
+  <use href="#mouse-pink" transform="translate(1128, 614) rotate(18)" />
+</svg>

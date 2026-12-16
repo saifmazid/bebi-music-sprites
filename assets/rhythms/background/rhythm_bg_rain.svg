@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="100%" height="100%">
+  <defs>
+    
+    <g id="pink-umbrella">
+      
+      <path fill="none" stroke="#E07C94" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M 0 14 L 0 28 C 0 36, 12 36, 12 28" />
+      <path fill="none" stroke="#F8AEBE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M 0 14 L 0 28 C 0 36, 12 36, 12 28" />
+      
+      <circle cx="0" cy="-23" r="3" fill="#F8AEBE" stroke="#E07C94" stroke-width="1.8" />
+      
+      <path fill="#F8AEBE" stroke="#E07C94" stroke-width="2.2" stroke-linejoin="round" d="M -32 8
+               C -34 -12, -16 -22, 0 -22
+               C 16 -22, 34 -12, 32 8
+               C 26 4, 18 4, 12 10
+               C 8 5, 2 5, 0 11
+               C -2 5, -8 5, -12 10
+               C -18 4, -26 4, -32 8 Z" />
+      
+      <path fill="#E88CA2" stroke="none" opacity="0.45" d="M -31 7 C -24 2, -16 3, -12 9 C -8 4, -2 4, 0 10 C 2 4, 8 4, 12 9 C 18 3, 26 2, 31 7 C 26 11, 18 10, 12 13 C 8 9, 2 9, 0 14 C -2 9, -8 9, -12 13 C -18 10, -26 11, -31 7 Z" />
+    </g>
+
+    
+    <path id="cyan-drop" d="M 0 -11 C -6 -1, -7 6, 0 9 C 7 6, 6 -1, 0 -11 Z" fill="#1CF2FF" stroke="#08B8D6" stroke-width="1.5" stroke-linejoin="round" />
+  </defs>
+
+  
+  
+  <rect x="0" y="0" width="1120" height="620" fill="#23A8FF" />
+
+  
+  <path fill="#3A83F2" d="M 0 375
+           C 120 335, 225 405, 360 398
+           C 510 390, 625 342, 785 342
+           C 935 342, 1025 385, 1120 372
+           L 1120 620 L 0 620 Z" />
+
+  
+  <path fill="#3F6CF2" d="M 0 520
+           C 155 485, 290 568, 465 562
+           C 645 556, 775 488, 945 495
+           C 1030 498, 1080 515, 1120 512
+           L 1120 620 L 0 620 Z" />
+
+  
+  
+  <g>
+    <circle cx="24" cy="24" r="4" fill="#17D9F5" opacity="0.7" />
+    <circle cx="198" cy="18" r="5.5" fill="#1F88E5" opacity="0.5" />
+    <circle cx="388" cy="22" r="4" fill="#17D9F5" opacity="0.7" />
+    <circle cx="578" cy="16" r="5.5" fill="#1F88E5" opacity="0.5" />
+    <circle cx="772" cy="24" r="4" fill="#17D9F5" opacity="0.7" />
+    <circle cx="964" cy="18" r="5.5" fill="#1F88E5" opacity="0.5" />
+
+    <circle cx="72" cy="176" r="3.5" fill="#17D9F5" opacity="0.75" />
+    <circle cx="232" cy="105" r="5.5" fill="#1C7ED6" opacity="0.55" />
+    <circle cx="445" cy="178" r="3.5" fill="#17D9F5" opacity="0.75" />
+    <circle cx="614" cy="108" r="5.5" fill="#1C7ED6" opacity="0.55" />
+    <circle cx="828" cy="176" r="3.5" fill="#17D9F5" opacity="0.75" />
+    <circle cx="998" cy="105" r="5.5" fill="#1C7ED6" opacity="0.55" />
+
+    <circle cx="152" cy="242" r="3.5" fill="#17D9F5" opacity="0.75" />
+    <circle cx="272" cy="228" r="4.5" fill="#1C7ED6" opacity="0.55" />
+    <circle cx="534" cy="244" r="3.5" fill="#17D9F5" opacity="0.75" />
+    <circle cx="654" cy="228" r="4.5" fill="#1C7ED6" opacity="0.55" />
+    <circle cx="916" cy="242" r="3.5" fill="#17D9F5" opacity="0.75" />
+    <circle cx="1038" cy="228" r="4.5" fill="#1C7ED6" opacity="0.55" />
+
+    <circle cx="424" cy="306" r="4" fill="#17D9F5" opacity="0.75" />
+    <circle cx="808" cy="304" r="4" fill="#17D9F5" opacity="0.75" />
+  </g>
+
+  
+  <g>
+    <circle cx="144" cy="462" r="5.5" fill="#2A65C9" opacity="0.65" />
+    <circle cx="212" cy="476" r="3.5" fill="#1CE8FF" opacity="0.8" />
+    <circle cx="526" cy="462" r="5.5" fill="#2A65C9" opacity="0.65" />
+    <circle cx="594" cy="476" r="3.5" fill="#1CE8FF" opacity="0.8" />
+    <circle cx="912" cy="462" r="5.5" fill="#2A65C9" opacity="0.65" />
+    <circle cx="980" cy="476" r="3.5" fill="#1CE8FF" opacity="0.8" />
+
+    <circle cx="32" cy="552" r="5" fill="#2B4EC2" opacity="0.65" />
+    <circle cx="276" cy="542" r="4" fill="#1CE8FF" opacity="0.8" />
+    <circle cx="416" cy="552" r="5" fill="#2B4EC2" opacity="0.65" />
+    <circle cx="658" cy="542" r="4" fill="#1CE8FF" opacity="0.8" />
+    <circle cx="798" cy="552" r="5" fill="#2B4EC2" opacity="0.65" />
+    <circle cx="1042" cy="542" r="4" fill="#1CE8FF" opacity="0.8" />
+  </g>
+
+  
+  
+  <use href="#cyan-drop" transform="translate(182, 42) rotate(-18)" />
+  <use href="#cyan-drop" transform="translate(352, 34) rotate(-22)" />
+  <use href="#cyan-drop" transform="translate(564, 42) rotate(-18)" />
+  <use href="#cyan-drop" transform="translate(734, 34) rotate(-22)" />
+  <use href="#cyan-drop" transform="translate(946, 42) rotate(-18)" />
+
+  
+  <use href="#cyan-drop" transform="translate(106, 128) rotate(-20)" />
+  <use href="#cyan-drop" transform="translate(302, 186) rotate(-24)" />
+  <use href="#cyan-drop" transform="translate(488, 128) rotate(-20)" />
+  <use href="#cyan-drop" transform="translate(684, 186) rotate(-24)" />
+  <use href="#cyan-drop" transform="translate(870, 128) rotate(-20)" />
+  <use href="#cyan-drop" transform="translate(1066, 186) rotate(-24)" />
+
+  
+  <use href="#cyan-drop" transform="translate(36, 266) rotate(-22)" />
+  <use href="#cyan-drop" transform="translate(192, 188) rotate(-20)" />
+  <use href="#cyan-drop" transform="translate(382, 266) rotate(-22)" />
+  <use href="#cyan-drop" transform="translate(574, 188) rotate(-20)" />
+  <use href="#cyan-drop" transform="translate(764, 266) rotate(-22)" />
+  <use href="#cyan-drop" transform="translate(956, 188) rotate(-20)" />
+
+  
+  <use href="#cyan-drop" transform="translate(148, 358) rotate(-22)" />
+  <use href="#cyan-drop" transform="translate(332, 352) rotate(-20)" />
+  <use href="#cyan-drop" transform="translate(468, 368) rotate(-22)" />
+  <use href="#cyan-drop" transform="translate(714, 352) rotate(-20)" />
+  <use href="#cyan-drop" transform="translate(850, 368) rotate(-22)" />
+  <use href="#cyan-drop" transform="translate(1096, 352) rotate(-20)" />
+
+  
+  <use href="#cyan-drop" transform="translate(32, 466) rotate(-22)" />
+  <use href="#cyan-drop" transform="translate(248, 468) rotate(-22)" />
+  <use href="#cyan-drop" transform="translate(414, 466) rotate(-22)" />
+  <use href="#cyan-drop" transform="translate(630, 468) rotate(-22)" />
+  <use href="#cyan-drop" transform="translate(796, 466) rotate(-22)" />
+  <use href="#cyan-drop" transform="translate(1012, 468) rotate(-22)" />
+
+  
+  <use href="#cyan-drop" transform="translate(162, 566) rotate(-22)" />
+  <use href="#cyan-drop" transform="translate(308, 608) rotate(-22)" />
+  <use href="#cyan-drop" transform="translate(544, 566) rotate(-22)" />
+  <use href="#cyan-drop" transform="translate(690, 608) rotate(-22)" />
+  <use href="#cyan-drop" transform="translate(926, 566) rotate(-22)" />
+  <use href="#cyan-drop" transform="translate(1072, 608) rotate(-22)" />
+
+  
+  
+  <use href="#pink-umbrella" transform="translate(68, 66) rotate(-16)" />
+  <use href="#pink-umbrella" transform="translate(418, 92) rotate(-14)" />
+  <use href="#pink-umbrella" transform="translate(800, 92) rotate(-14)" />
+  <use href="#pink-umbrella" transform="translate(1106, 86) rotate(-14)" />
+
+  
+  <use href="#pink-umbrella" transform="translate(302, 396) rotate(-15)" />
+  <use href="#pink-umbrella" transform="translate(662, 396) rotate(-15)" />
+  <use href="#pink-umbrella" transform="translate(1018, 396) rotate(-15)" />
+
+  
+  <use href="#pink-umbrella" transform="translate(74, 534) rotate(-16)" />
+  <use href="#pink-umbrella" transform="translate(422, 534) rotate(-16)" />
+  <use href="#pink-umbrella" transform="translate(804, 534) rotate(-16)" />
+  <use href="#pink-umbrella" transform="translate(1108, 534) rotate(-16)" />
+</svg>

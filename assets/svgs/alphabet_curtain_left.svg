@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 620" width="100%" height="100%">
+  <defs>
+    
+    <linearGradient id="curtainLeftGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#141E47" />
+      <stop offset="20%" stop-color="#192557" />
+      <stop offset="40%" stop-color="#121B42" />
+      <stop offset="60%" stop-color="#1C2B63" />
+      <stop offset="75%" stop-color="#141E47" />
+      <stop offset="90%" stop-color="#233575" />
+      <stop offset="100%" stop-color="#101838" />
+    </linearGradient>
+
+    
+    <linearGradient id="valanceGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1F306D" />
+      <stop offset="100%" stop-color="#0E1533" />
+    </linearGradient>
+  </defs>
+
+  
+  <path fill="url(#curtainLeftGrad)" d="M 0 0
+           L 150 0
+           C 142 60, 134 140, 138 220
+           C 142 300, 155 380, 150 460
+           C 145 540, 135 590, 142 620
+           L 0 620 Z" />
+
+  
+  <g opacity="0.35">
+    <path d="M 28 0 C 22 150, 24 350, 22 620" stroke="#4862BF" stroke-width="6" fill="none" stroke-linecap="round" />
+    <path d="M 32 0 C 26 150, 28 350, 26 620" stroke="#0A0F26" stroke-width="4" fill="none" stroke-linecap="round" />
+    
+    <path d="M 60 0 C 54 180, 58 380, 55 620" stroke="#4862BF" stroke-width="7" fill="none" stroke-linecap="round" />
+    <path d="M 65 0 C 59 180, 63 380, 60 620" stroke="#0A0F26" stroke-width="4" fill="none" stroke-linecap="round" />
+
+    <path d="M 94 0 C 88 160, 92 400, 89 620" stroke="#4862BF" stroke-width="6" fill="none" stroke-linecap="round" />
+    <path d="M 98 0 C 92 160, 96 400, 93 620" stroke="#0A0F26" stroke-width="4" fill="none" stroke-linecap="round" />
+
+    <path d="M 126 0 C 120 190, 122 410, 118 620" stroke="#4862BF" stroke-width="5" fill="none" stroke-linecap="round" />
+    <path d="M 130 0 C 124 190, 126 410, 122 620" stroke="#0A0F26" stroke-width="4" fill="none" stroke-linecap="round" />
+  </g>
+
+  
+  <path fill="url(#valanceGrad)" stroke="#0E1533" stroke-width="2" d="M 0 0 L 150 0 C 140 22, 115 36, 90 32 C 65 36, 40 40, 0 28 Z" />
+</svg>

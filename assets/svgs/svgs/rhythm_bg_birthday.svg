@@ -1,0 +1,238 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="100%" height="100%">
+  <defs>
+    
+    <g id="gift-orange">
+      
+      <path fill="#FFE366" stroke="#E09424" stroke-width="2" stroke-linejoin="round" d="M -2 -26 C -16 -42, -32 -32, -26 -18 C -22 -10, -8 -16, -2 -22 Z" />
+      <path fill="#FFE366" stroke="#E09424" stroke-width="2" stroke-linejoin="round" d="M 2 -26 C 16 -42, 32 -32, 26 -18 C 22 -10, 8 -16, 2 -22 Z" />
+      
+      <path fill="#FFB838" stroke="#E08B19" stroke-width="2" stroke-linejoin="round" d="M -26 -10 L 26 -10 L 22 30 L -22 30 Z" />
+      
+      <rect x="-30" y="-22" width="60" height="14" rx="4" fill="#FFB838" stroke="#E08B19" stroke-width="2" />
+      
+      <polygon points="-5,-22 5,-22 4,30 -4,30" fill="#FFE366" stroke="#E09424" stroke-width="1.6" stroke-linejoin="round" />
+      
+      <circle cx="0" cy="-23" r="5" fill="#FFE366" stroke="#E09424" stroke-width="1.8" />
+    </g>
+
+    
+    <g id="gift-yellow-large">
+      
+      <path fill="#FA7E78" stroke="#D95652" stroke-width="2.2" stroke-linejoin="round" d="M -3 -34 C -24 -58, -48 -44, -40 -22 C -34 -10, -12 -18, -3 -28 Z" />
+      <path fill="#FA7E78" stroke="#D95652" stroke-width="2.2" stroke-linejoin="round" d="M 3 -34 C 24 -58, 48 -44, 40 -22 C 34 -10, 12 -18, 3 -28 Z" />
+      
+      <path d="M -8 -28 L -24 -32 M 8 -28 L 24 -32" stroke="#D95652" stroke-width="2" stroke-linecap="round" />
+      
+      <path fill="#FCE374" stroke="#E0A52B" stroke-width="2.2" stroke-linejoin="round" d="M -38 -14 L 38 -14 L 33 44 L -33 44 Z" />
+      
+      <rect x="-44" y="-30" width="88" height="20" rx="6" fill="#FCE374" stroke="#E0A52B" stroke-width="2.2" />
+      
+      <polygon points="-8,-30 8,-30 7,44 -7,44" fill="#FA7E78" stroke="#D95652" stroke-width="1.8" stroke-linejoin="round" />
+      
+      <rect x="-7" y="-36" width="14" height="12" rx="5" fill="#FA7E78" stroke="#D95652" stroke-width="2" />
+    </g>
+
+    
+    <g id="star-cream">
+      <path fill="#FCEAD2" stroke="#F0BD9E" stroke-width="2" stroke-linejoin="round" d="M 0 -42
+               C 5 -42, 10 -24, 14 -20
+               C 18 -16, 38 -18, 40 -12
+               C 42 -6, 26 4, 24 10
+               C 22 16, 30 34, 25 38
+               C 20 42, 6 28, 0 28
+               C -6 28, -20 42, -25 38
+               C -30 34, -22 16, -24 10
+               C -26 4, -42 -6, -40 -12
+               C -38 -18, -18 -16, -14 -20
+               C -10 -24, -5 -42, 0 -42 Z" />
+    </g>
+
+    
+    <g id="star-coral">
+      <path fill="#FA7E78" stroke="#D95652" stroke-width="2" stroke-linejoin="round" d="M 0 -28
+               C 3.5 -28, 7 -16, 9.5 -13.5
+               C 12 -11, 25 -12, 27 -8
+               C 28.5 -4, 17.5 3, 16 7
+               C 14.5 11, 20 23, 17 25.5
+               C 13.5 28, 4 19, 0 19
+               C -4 19, -13.5 28, -17 25.5
+               C -20 23, -14.5 11, -16 7
+               C -17.5 3, -28.5 -4, -27 -8
+               C -25 -12, -12 -11, -9.5 -13.5
+               C -7 -16, -3.5 -28, 0 -28 Z" />
+    </g>
+
+    
+    <g id="balloon-coral">
+      
+      <path fill="none" stroke="#FCEAD2" stroke-width="2.2" stroke-linecap="round" d="M 0 38 C -8 54, -24 58, -32 48 C -38 40, -28 32, -24 40 C -20 48, -36 62, -52 54 C -62 49, -68 42, -74 46" />
+      
+      <polygon points="-4,34 4,34 6,40 -6,40" fill="#FA946B" stroke="#E06D48" stroke-width="1.8" stroke-linejoin="round" />
+      
+      <ellipse cx="0" cy="0" rx="28" ry="34" fill="#FA946B" stroke="#E06D48" stroke-width="2" />
+    </g>
+
+    
+    <g id="balloon-yellow">
+      
+      <path fill="none" stroke="#FCEAD2" stroke-width="2.2" stroke-linecap="round" d="M 0 38 C 8 54, 24 58, 32 48 C 38 40, 28 32, 24 40 C 20 48, 36 62, 52 54 C 62 49, 68 42, 74 46" />
+      
+      <polygon points="-4,34 4,34 6,40 -6,40" fill="#FCC856" stroke="#E09E24" stroke-width="1.8" stroke-linejoin="round" />
+      
+      <ellipse cx="0" cy="0" rx="28" ry="34" fill="#FCC856" stroke="#E09E24" stroke-width="2" />
+    </g>
+
+    
+    <g id="party-streamer">
+      <path fill="#FBA6AD" stroke="#E07582" stroke-width="1.8" stroke-linejoin="round" d="M 18 -38
+               C 0 -46, -18 -36, -16 -20
+               C -14 -6, 6 -4, 8 4
+               C 10 12, -10 12, -14 2
+               C -18 -8, -4 -18, 12 -14
+               C 22 -11, 24 0, 14 6
+               C 2 13, -16 14, -14 30
+               C -12 42, 2 48, 14 42
+               L 8 34
+               C 0 38, -6 34, -6 26
+               C -6 18, 8 16, 18 10
+               C 30 2, 28 -16, 12 -20
+               C -4 -24, -10 -12, -4 -4
+               C 2 4, 14 2, 12 -4
+               C 10 -10, -6 -10, -8 -22
+               C -10 -32, 2 -36, 12 -30 Z" />
+    </g>
+  </defs>
+
+  
+  
+  <rect x="0" y="0" width="1120" height="620" fill="#FCB9C2" />
+
+  
+  <path fill="#FAA69E" d="M 0 388
+           C 145 340, 275 425, 435 415
+           C 595 405, 725 335, 895 345
+           C 1015 352, 1075 378, 1120 372
+           L 1120 620 L 0 620 Z" />
+
+  
+  <path fill="#F79288" d="M 0 535
+           C 165 495, 305 585, 485 575
+           C 665 565, 795 495, 965 502
+           C 1040 506, 1085 524, 1120 518
+           L 1120 620 L 0 620 Z" />
+
+  
+  <g opacity="0.88">
+    
+    <g fill="#FCE67E">
+      <circle cx="116" cy="18" r="5" />
+      <circle cx="268" cy="48" r="6.5" />
+      <circle cx="294" cy="44" r="4.5" />
+      <circle cx="496" cy="18" r="5" />
+      <circle cx="648" cy="48" r="6.5" />
+      <circle cx="674" cy="44" r="4.5" />
+      <circle cx="876" cy="18" r="5" />
+      <circle cx="1028" cy="48" r="6.5" />
+      <circle cx="1054" cy="44" r="4.5" />
+
+      <circle cx="12" cy="138" r="6.5" />
+      <circle cx="126" cy="218" r="5.5" />
+      <circle cx="128" cy="244" r="6.5" />
+      <circle cx="212" cy="158" r="5" />
+      <circle cx="348" cy="222" r="4" />
+      <circle cx="392" cy="138" r="6.5" />
+      <circle cx="506" cy="218" r="5.5" />
+      <circle cx="508" cy="244" r="6.5" />
+      <circle cx="592" cy="158" r="5" />
+      <circle cx="728" cy="222" r="4" />
+      <circle cx="772" cy="138" r="6.5" />
+      <circle cx="886" cy="218" r="5.5" />
+      <circle cx="888" cy="244" r="6.5" />
+      <circle cx="972" cy="158" r="5" />
+      <circle cx="1108" cy="222" r="4" />
+
+      <circle cx="136" cy="348" r="7.5" />
+      <circle cx="174" cy="356" r="5" />
+      <circle cx="516" cy="348" r="7.5" />
+      <circle cx="554" cy="356" r="5" />
+      <circle cx="896" cy="348" r="7.5" />
+      <circle cx="934" cy="356" r="5" />
+
+      <circle cx="18" cy="422" r="5" />
+      <circle cx="212" cy="446" r="5" />
+      <circle cx="332" cy="426" r="6.5" />
+      <circle cx="344" cy="456" r="5.5" />
+      <circle cx="398" cy="422" r="5" />
+      <circle cx="592" cy="446" r="5" />
+      <circle cx="712" cy="426" r="6.5" />
+      <circle cx="724" cy="456" r="5.5" />
+      <circle cx="778" cy="422" r="5" />
+      <circle cx="972" cy="446" r="5" />
+      <circle cx="1092" cy="426" r="6.5" />
+      <circle cx="1104" cy="456" r="5.5" />
+
+      <circle cx="118" cy="488" r="4.5" />
+      <circle cx="272" cy="536" r="6.5" />
+      <circle cx="298" cy="532" r="4.5" />
+      <circle cx="498" cy="488" r="4.5" />
+      <circle cx="652" cy="536" r="6.5" />
+      <circle cx="678" cy="532" r="4.5" />
+      <circle cx="878" cy="488" r="4.5" />
+      <circle cx="1032" cy="536" r="6.5" />
+      <circle cx="1058" cy="532" r="4.5" />
+    </g>
+
+    
+    <g fill="#FFAA2B">
+      <circle cx="188" cy="248" r="6" />
+      <circle cx="568" cy="248" r="6" />
+      <circle cx="948" cy="248" r="6" />
+    </g>
+  </g>
+
+  
+  <use href="#gift-orange" transform="translate(72, 74) rotate(8)" />
+  <use href="#star-cream" transform="translate(204, 58) rotate(12)" />
+  <use href="#balloon-coral" transform="translate(328, 128) rotate(24)" />
+
+  <use href="#gift-orange" transform="translate(452, 74) rotate(8)" />
+  <use href="#star-cream" transform="translate(584, 58) rotate(12)" />
+  <use href="#balloon-coral" transform="translate(708, 128) rotate(24)" />
+
+  <use href="#gift-orange" transform="translate(832, 74) rotate(8)" />
+  <use href="#star-cream" transform="translate(964, 58) rotate(12)" />
+  <use href="#balloon-coral" transform="translate(1088, 128) rotate(24)" />
+
+  
+  <use href="#star-coral" transform="translate(46, 236) rotate(-14)" />
+  <use href="#party-streamer" transform="translate(166, 224) rotate(-8)" />
+
+  <use href="#star-coral" transform="translate(426, 236) rotate(-14)" />
+  <use href="#party-streamer" transform="translate(546, 224) rotate(-8)" />
+
+  <use href="#star-coral" transform="translate(806, 236) rotate(-14)" />
+  <use href="#party-streamer" transform="translate(926, 224) rotate(-8)" />
+
+  
+  <use href="#balloon-yellow" transform="translate(72, 368) rotate(-26)" />
+  <use href="#gift-yellow-large" transform="translate(282, 344) rotate(-12)" />
+
+  <use href="#balloon-yellow" transform="translate(452, 368) rotate(-26)" />
+  <use href="#gift-yellow-large" transform="translate(662, 344) rotate(-12)" />
+
+  <use href="#balloon-yellow" transform="translate(832, 368) rotate(-26)" />
+  <use href="#gift-yellow-large" transform="translate(1042, 344) rotate(-12)" />
+
+  
+  <use href="#gift-orange" transform="translate(72, 558) rotate(8)" />
+  <use href="#star-cream" transform="translate(204, 542) rotate(12)" />
+  <use href="#balloon-coral" transform="translate(328, 608) rotate(24)" />
+
+  <use href="#gift-orange" transform="translate(452, 558) rotate(8)" />
+  <use href="#star-cream" transform="translate(584, 542) rotate(12)" />
+  <use href="#balloon-coral" transform="translate(708, 608) rotate(24)" />
+
+  <use href="#gift-orange" transform="translate(832, 558) rotate(8)" />
+  <use href="#star-cream" transform="translate(964, 542) rotate(12)" />
+  <use href="#balloon-coral" transform="translate(1088, 608) rotate(24)" />
+</svg>

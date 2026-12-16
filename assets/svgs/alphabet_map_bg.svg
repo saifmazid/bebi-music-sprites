@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 620" width="100%" height="100%">
+  <defs>
+    <linearGradient id="roadMeadowGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#92E04E" />
+      <stop offset="50%" stop-color="#74C932" />
+      <stop offset="100%" stop-color="#56AD20" />
+    </linearGradient>
+
+    <linearGradient id="roadPathGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FCECB3" />
+      <stop offset="50%" stop-color="#F8E196" />
+      <stop offset="100%" stop-color="#F2D479" />
+    </linearGradient>
+
+    <radialGradient id="roadPondGrad" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#8CEEFF" />
+      <stop offset="65%" stop-color="#3BB8F2" />
+      <stop offset="100%" stop-color="#1B85C4" />
+    </radialGradient>
+
+    
+    <path id="windingTrail" d="M 110 430
+             C 220 430, 240 170, 390 170
+             C 540 170, 510 470, 670 470
+             C 830 470, 820 155, 990 155
+             C 1160 155, 1140 480, 1310 480
+             C 1480 480, 1470 165, 1640 165
+             C 1810 165, 1790 465, 1960 465
+             C 2120 465, 2150 250, 2295 250" />
+
+    <g id="map-tree">
+      <ellipse cx="0" cy="34" rx="22" ry="7" fill="#438F16" opacity="0.5" />
+      <rect x="-5" y="12" width="10" height="22" rx="3" fill="#825024" stroke="#4D2C10" stroke-width="2" />
+      <circle cx="-14" cy="4" r="16" fill="#4BA81C" stroke="#2F700E" stroke-width="2" />
+      <circle cx="14" cy="4" r="16" fill="#4BA81C" stroke="#2F700E" stroke-width="2" />
+      <circle cx="0" cy="-10" r="21" fill="#63C728" stroke="#2F700E" stroke-width="2" />
+      <circle cx="-7" cy="-15" r="8" fill="#8FE34D" opacity="0.55" />
+    </g>
+
+    <g id="map-bush">
+      <circle cx="-16" cy="5" r="15" fill="#489E1A" stroke="#2F700E" stroke-width="2" />
+      <circle cx="16" cy="5" r="15" fill="#489E1A" stroke="#2F700E" stroke-width="2" />
+      <circle cx="0" cy="-5" r="19" fill="#62C427" stroke="#2F700E" stroke-width="2" />
+    </g>
+
+    <g id="map-flower">
+      <circle cx="-5" cy="-2" r="4" fill="#FFF7B2" />
+      <circle cx="5" cy="-2" r="4" fill="#FFF7B2" />
+      <circle cx="-3" cy="5" r="4" fill="#FFF7B2" />
+      <circle cx="3" cy="5" r="4" fill="#FFF7B2" />
+      <circle cx="0" cy="-6" r="4" fill="#FFF7B2" />
+      <circle cx="0" cy="1" r="3.5" fill="#FFB82E" />
+    </g>
+
+    <g id="map-grass">
+      <path d="M -8 6 L -12 -6 M 0 6 L 0 -9 M 8 6 L 12 -5" stroke="#428F17" stroke-width="2.4" stroke-linecap="round" />
+    </g>
+  </defs>
+
+  
+  <rect x="0" y="0" width="2400" height="620" fill="url(#roadMeadowGrad)" />
+  <g fill="#5CB523" opacity="0.32">
+    <ellipse cx="260" cy="510" rx="150" ry="45" />
+    <ellipse cx="760" cy="110" rx="170" ry="42" />
+    <ellipse cx="1220" cy="535" rx="180" ry="46" />
+    <ellipse cx="1740" cy="105" rx="165" ry="42" />
+    <ellipse cx="2180" cy="525" rx="155" ry="44" />
+  </g>
+
+  
+  <g transform="translate(530, 120)">
+    <ellipse cx="0" cy="2" rx="96" ry="38" fill="#499E20" opacity="0.55" />
+    <ellipse cx="0" cy="0" rx="88" ry="33" fill="url(#roadPondGrad)" stroke="#2280B8" stroke-width="2.5" />
+    <path d="M -46 -4 C -20 -13, 18 -12, 42 -3" fill="none" stroke="#D4F8FF" stroke-width="3" stroke-linecap="round" opacity="0.8" />
+    <path d="M -25 10 C -5 15, 15 14, 30 9" fill="none" stroke="#9CE8FF" stroke-width="2.2" stroke-linecap="round" opacity="0.6" />
+  </g>
+
+  <g transform="translate(1540, 505)">
+    <ellipse cx="0" cy="2" rx="102" ry="40" fill="#499E20" opacity="0.55" />
+    <ellipse cx="0" cy="0" rx="94" ry="35" fill="url(#roadPondGrad)" stroke="#2280B8" stroke-width="2.5" />
+    <path d="M -48 -4 C -22 -14, 20 -13, 45 -3" fill="none" stroke="#D4F8FF" stroke-width="3" stroke-linecap="round" opacity="0.8" />
+  </g>
+
+  
+  <use href="#windingTrail" fill="none" stroke="#CFA94E" stroke-width="92" stroke-linecap="round" stroke-linejoin="round" />
+  <use href="#windingTrail" fill="none" stroke="url(#roadPathGrad)" stroke-width="78" stroke-linecap="round" stroke-linejoin="round" />
+  <use href="#windingTrail" fill="none" stroke="#E3C166" stroke-width="3.5" stroke-dasharray="14 18" stroke-linecap="round" opacity="0.7" />
+
+  
+  <use href="#map-tree" transform="translate(215, 295)" />
+  <use href="#map-tree" transform="translate(765, 290) scale(0.95)" />
+  <use href="#map-tree" transform="translate(1315, 295) scale(1.05)" />
+  <use href="#map-tree" transform="translate(1875, 290) scale(0.95)" />
+
+  <use href="#map-bush" transform="translate(120, 520)" />
+  <use href="#map-bush" transform="translate(410, 95) scale(0.85)" />
+  <use href="#map-bush" transform="translate(675, 550)" />
+  <use href="#map-bush" transform="translate(990, 90) scale(0.9)" />
+  <use href="#map-bush" transform="translate(1150, 545)" />
+  <use href="#map-bush" transform="translate(1640, 95) scale(0.85)" />
+  <use href="#map-bush" transform="translate(1980, 545)" />
+  <use href="#map-bush" transform="translate(2260, 145) scale(0.9)" />
+
+  <use href="#map-grass" transform="translate(290, 480)" />
+  <use href="#map-grass" transform="translate(590, 260)" />
+  <use href="#map-grass" transform="translate(880, 510)" />
+  <use href="#map-grass" transform="translate(1190, 250)" />
+  <use href="#map-grass" transform="translate(1460, 320)" />
+  <use href="#map-grass" transform="translate(1740, 520)" />
+  <use href="#map-grass" transform="translate(2060, 260)" />
+
+  <use href="#map-flower" transform="translate(175, 340)" />
+  <use href="#map-flower" transform="translate(455, 290)" />
+  <use href="#map-flower" transform="translate(730, 370)" />
+  <use href="#map-flower" transform="translate(1045, 295)" />
+  <use href="#map-flower" transform="translate(1375, 365)" />
+  <use href="#map-flower" transform="translate(1695, 290)" />
+  <use href="#map-flower" transform="translate(2015, 360)" />
+
+  
+  <g transform="translate(105, 325)">
+    <rect x="-5" y="16" width="10" height="46" rx="3" fill="#7D4C24" stroke="#4D2B10" stroke-width="2" />
+    <rect x="-44" y="-16" width="88" height="36" rx="8" fill="#CF8E4C" stroke="#6E3F18" stroke-width="2.5" />
+    <text x="0" y="8" text-anchor="middle" fill="#FFFFFF" stroke="#5E3512" stroke-width="1.2" font-family="Arial, sans-serif" font-weight="900" font-size="18" letter-spacing="1">START</text>
+  </g>
+
+  
+  <g transform="translate(2305, 185)">
+    <ellipse cx="0" cy="36" rx="26" ry="8" fill="#438F16" opacity="0.5" />
+    <rect x="-15" y="22" width="30" height="10" rx="3" fill="#8C5828" stroke="#523010" stroke-width="2" />
+    <rect x="-9" y="11" width="18" height="12" fill="#F2B724" stroke="#A87408" stroke-width="2" />
+    <path fill="#FFD842" stroke="#A87408" stroke-width="2.2" stroke-linejoin="round" d="M -24 -24 L 24 -24 L 19 2 C 17 13, 8 16, 0 16 C -8 16, -17 13, -19 2 Z" />
+    <path fill="none" stroke="#F2B724" stroke-width="4" stroke-linecap="round" d="M -24 -18 C -34 -18, -34 -4, -21 -2" />
+    <path fill="none" stroke="#F2B724" stroke-width="4" stroke-linecap="round" d="M 24 -18 C 34 -18, 34 -4, 21 -2" />
+  </g>
+</svg>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 120 120">
+  <!-- Generator: Adobe Illustrator 29.8.2, SVG Export Plug-In . SVG Version: 2.1.1 Build 3)  -->
+  <defs>
+    <style>
+      .st0 {
+        stroke: #e08b10;
+        stroke-width: 2.5px;
+      }
+
+      .st0, .st1, .st2 {
+        fill: none;
+      }
+
+      .st3, .st4 {
+        fill: #fff;
+      }
+
+      .st5 {
+        fill: #fff7b2;
+        opacity: .55;
+      }
+
+      .st5, .st1 {
+        isolation: isolate;
+      }
+
+      .st1 {
+        opacity: .85;
+        stroke: url(#linear-gradient1);
+        stroke-width: 2px;
+      }
+
+      .st4 {
+        stroke-linejoin: round;
+        stroke-width: 2px;
+      }
+
+      .st4, .st2 {
+        stroke: #fff;
+      }
+
+      .st6 {
+        fill: url(#linear-gradient);
+      }
+
+      .st2 {
+        stroke-linecap: round;
+        stroke-miterlimit: 4;
+        stroke-width: 9.5px;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="-473.81" y1="595.91" x2="-473.21" y2="595.11" gradientTransform="translate(45517 57229) scale(96 -96)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd84d"/>
+      <stop offset=".55" stop-color="#ffc229"/>
+      <stop offset="1" stop-color="#f5a618"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient1" x1="-473.24" y1="595.74" x2="-473.24" y2="594.74" gradientTransform="translate(43124.5 54226.5) scale(91 -91)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff099"/>
+      <stop offset="1" stop-color="#e68e0e"/>
+    </linearGradient>
+  </defs>
+  <circle class="st3" cx="60" cy="60" r="53"/>
+  <circle class="st0" cx="60" cy="60" r="49.5"/>
+  <circle class="st6" cx="60" cy="60" r="48"/>
+  <circle class="st1" cx="60" cy="60" r="45.5"/>
+  <path class="st5" d="M30,36c12-14,48-14,60,0-14-6-46-6-60,0Z"/>
+  <g>
+    <path class="st2" d="M81.01,51.14c-5.65-11.38-19.45-16.02-30.83-10.38-11.38,5.65-16.02,19.45-10.38,30.83,5.65,11.38,19.45,16.02,30.83,10.38,3.15-1.56,5.89-3.82,8.03-6.61"/>
+    <polygon class="st4" points="89.7 43.75 85.46 61.36 68.35 53.15 89.7 43.75"/>
+  </g>
+</svg>

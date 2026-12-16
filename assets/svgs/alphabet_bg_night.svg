@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="100%" height="100%">
+  <defs>
+    
+    <linearGradient id="nightSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#14103B" />
+      <stop offset="50%" stop-color="#1D1854" />
+      <stop offset="100%" stop-color="#2D216B" />
+    </linearGradient>
+
+    
+    <linearGradient id="nightCloud" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#675E9E" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#3D346B" stop-opacity="0.6" />
+    </linearGradient>
+
+    
+    <linearGradient id="hillBack" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E472A" />
+      <stop offset="100%" stop-color="#122B19" />
+    </linearGradient>
+    <linearGradient id="hillFront" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#29633A" />
+      <stop offset="100%" stop-color="#183D23" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="1120" height="620" fill="url(#nightSky)" />
+
+  
+  <g fill="#FFE66D">
+    <circle cx="80" cy="50" r="2" />
+    <circle cx="160" cy="120" r="1.5" />
+    <circle cx="280" cy="40" r="2.5" />
+    <circle cx="340" cy="90" r="1.5" />
+    <circle cx="480" cy="60" r="2.5" />
+    <circle cx="620" cy="40" r="2" />
+    <circle cx="710" cy="110" r="1.5" />
+    <circle cx="840" cy="50" r="3" />
+    <circle cx="950" cy="80" r="1.5" />
+    <circle cx="1040" cy="60" r="2.5" />
+    
+    <path d="M 120 40 L 123 48 L 131 51 L 123 54 L 120 62 L 117 54 L 109 51 L 117 48 Z" />
+    <path d="M 880 70 L 882 76 L 888 78 L 882 80 L 880 86 L 878 80 L 872 78 L 878 76 Z" />
+    <path d="M 410 30 L 412 35 L 417 37 L 412 39 L 410 44 L 408 39 L 403 37 L 408 35 Z" />
+  </g>
+
+  
+  <g fill="url(#nightCloud)">
+    
+    <path d="M 100 160 C 80 160, 60 140, 70 115 C 70 85, 110 70, 135 90 C 150 75, 195 75, 205 105 C 220 100, 240 120, 235 135 C 240 155, 210 170, 180 165 C 160 175, 120 175, 100 160 Z" />
+    
+    <path d="M 580 140 C 565 140, 550 125, 555 105 C 555 80, 585 70, 605 85 C 615 70, 650 70, 660 95 C 675 90, 690 105, 685 120 C 690 135, 665 145, 645 142 C 630 150, 600 150, 580 140 Z" />
+    
+    <path d="M 840 120 C 825 120, 810 105, 815 85 C 815 60, 845 50, 865 65 C 875 50, 910 50, 920 75 C 935 70, 950 85, 945 100 C 950 115, 925 125, 905 122 C 890 130, 860 130, 840 120 Z" />
+  </g>
+
+  
+  <path fill="url(#hillBack)" d="M 0 350
+           C 180 320, 340 380, 520 370
+           C 700 360, 860 330, 1120 355
+           L 1120 620 L 0 620 Z" />
+
+  
+  <path fill="url(#hillFront)" d="M 0 420
+           C 200 400, 420 470, 640 450
+           C 860 430, 980 400, 1120 425
+           L 1120 620 L 0 620 Z" />
+
+  
+  <g fill="#183D23">
+    
+    <polygon points="50,290 35,330 65,330" opacity="0.85" />
+    <polygon points="50,310 30,355 70,355" opacity="0.85" />
+    <polygon points="50,335 25,385 75,385" opacity="0.85" />
+    
+    <polygon points="1030,280 1015,320 1045,320" />
+    <polygon points="1030,300 1010,345 1050,345" />
+    <polygon points="1030,325 1005,375 1055,375" />
+
+    <polygon points="1070,310 1058,345 1082,345" />
+    <polygon points="1070,330 1053,365 1087,365" />
+    <polygon points="1070,350 1048,390 1092,390" />
+  </g>
+
+  
+  <g transform="translate(180, 470)">
+    <path fill="#E84444" d="M -12 0 C -12 -14, 12 -14, 12 0 Z" />
+    <ellipse cx="-4" cy="-5" rx="2" ry="1.5" fill="#FFFFFF" />
+    <ellipse cx="4" cy="-3" rx="1.5" ry="1" fill="#FFFFFF" />
+    <rect x="-3" y="0" width="6" height="12" rx="2" fill="#FCEAD2" />
+  </g>
+  <g transform="translate(920, 480)">
+    <path fill="#E84444" d="M -10 0 C -10 -12, 10 -12, 10 0 Z" />
+    <ellipse cx="-3" cy="-4" rx="1.8" ry="1.2" fill="#FFFFFF" />
+    <ellipse cx="3" cy="-3" rx="1.5" ry="1" fill="#FFFFFF" />
+    <rect x="-2.5" y="0" width="5" height="10" rx="2" fill="#FCEAD2" />
+  </g>
+</svg>

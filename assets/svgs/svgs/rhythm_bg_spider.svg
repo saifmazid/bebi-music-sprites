@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="100%" height="100%">
+  <defs>
+    
+    <pattern id="itsyBitsySpiderPattern" x="0" y="0" width="385" height="310" patternUnits="userSpaceOnUse">
+      
+      <g fill="#C964D9" opacity="0.55">
+        <circle cx="115" cy="68" r="6" />
+        <circle cx="242" cy="48" r="7" />
+        <circle cx="348" cy="142" r="6" />
+        <circle cx="122" cy="146" r="7" />
+        <circle cx="195" cy="162" r="5" />
+        <circle cx="88" cy="222" r="6" />
+        <circle cx="222" cy="212" r="7" />
+        <circle cx="332" cy="278" r="6" />
+      </g>
+
+      
+      <g transform="translate(88, 72) rotate(-18)" opacity="0.92">
+        
+        <g fill="#9BB5FF" stroke="#6F8EE6" stroke-width="1.8" stroke-linejoin="round">
+          <path d="M -22 -14 C -40 -26, -46 -42, -38 -52 C -34 -46, -34 -34, -18 -20 Z" />
+          <path d="M -26 -2 C -46 -8, -56 -22, -52 -34 C -46 -28, -42 -16, -24 -8 Z" />
+          <path d="M -26 10 C -46 10, -58 2, -58 -10 C -50 -6, -44 2, -24 4 Z" />
+          <path d="M -20 20 C -38 28, -44 42, -36 52 C -32 44, -30 32, -16 24 Z" />
+        </g>
+        
+        <g fill="#9BB5FF" stroke="#6F8EE6" stroke-width="1.8" stroke-linejoin="round">
+          <path d="M 22 -14 C 40 -26, 46 -42, 38 -52 C 34 -46, 34 -34, 18 -20 Z" />
+          <path d="M 26 -2 C 46 -8, 56 -22, 52 -34 C 46 -28, 42 -16, 24 -8 Z" />
+          <path d="M 26 10 C 46 10, 58 2, 58 -10 C 50 -6, 44 2, 24 4 Z" />
+          <path d="M 20 20 C 38 28, 44 42, 36 52 C 32 44, 30 32, 16 24 Z" />
+        </g>
+        
+        <circle cx="0" cy="4" r="28" fill="#A6BEFF" stroke="#6F8EE6" stroke-width="2" />
+        
+        <circle cx="0" cy="-22" r="14" fill="#A6BEFF" stroke="#6F8EE6" stroke-width="2" />
+        
+        <path d="M -5 -34 Q -8 -42, -2 -44 M 5 -34 Q 8 -42, 2 -44" fill="none" stroke="#6F8EE6" stroke-width="2" stroke-linecap="round" />
+      </g>
+
+      
+      <g transform="translate(188, 38) rotate(12)" stroke="#F59CE8" stroke-width="1.8" fill="none" opacity="0.92">
+        
+        <line x1="0" y1="-34" x2="0" y2="34" />
+        <line x1="-34" y1="0" x2="34" y2="0" />
+        <line x1="-24" y1="-24" x2="24" y2="24" />
+        <line x1="-24" y1="24" x2="24" y2="-24" />
+        
+        <polygon points="0,-10 7,-7 10,0 7,7 0,10 -7,7 -10,0 -7,-7" />
+        <polygon points="0,-20 14,-14 20,0 14,14 0,20 -14,14 -20,0 -14,-14" />
+        <polygon points="0,-30 21,-21 30,0 21,21 0,30 -21,21 -30,0 -21,-21" />
+      </g>
+
+      
+      <g transform="translate(302, 86) rotate(28)" opacity="0.92">
+        <g fill="#59C9FF" stroke="#319ED9" stroke-width="1.7" stroke-linejoin="round">
+          <path d="M -17 -11 C -31 -20, -36 -33, -30 -40 C -26 -36, -26 -26, -14 -16 Z" />
+          <path d="M -20 -2 C -36 -6, -44 -17, -40 -26 C -36 -22, -33 -12, -19 -6 Z" />
+          <path d="M -20 8 C -36 8, -45 2, -45 -8 C -39 -5, -34 2, -19 3 Z" />
+          <path d="M -16 16 C -30 22, -34 33, -28 40 C -25 34, -23 25, -13 19 Z" />
+          <path d="M 17 -11 C 31 -20, 36 -33, 30 -40 C 26 -36, 26 -26, 14 -16 Z" />
+          <path d="M 20 -2 C 36 -6, 44 -17, 40 -26 C 36 -22, 33 -12, 19 -6 Z" />
+          <path d="M 20 8 C 36 8, 45 2, 45 -8 C 39 -5, 34 2, 19 3 Z" />
+          <path d="M 16 16 C 30 22, 34 33, 28 40 C 25 34, 23 25, 13 19 Z" />
+        </g>
+        <circle cx="0" cy="3" r="22" fill="#6BD0FF" stroke="#319ED9" stroke-width="1.9" />
+        <circle cx="0" cy="-17" r="11" fill="#6BD0FF" stroke="#319ED9" stroke-width="1.9" />
+        <path d="M -4 -26 Q -6 -33, -2 -35 M 4 -26 Q 6 -33, 2 -35" fill="none" stroke="#319ED9" stroke-width="1.8" stroke-linecap="round" />
+      </g>
+
+      
+      <g transform="translate(178, 128)" opacity="0.95">
+        
+        <path fill="#FAD6FF" stroke="#C782D6" stroke-width="1.8" stroke-linejoin="round" d="M -24 14
+                 C -34 14, -38 -2, -26 -8
+                 C -24 -22, -4 -26, 6 -14
+                 C 18 -18, 34 -6, 28 10
+                 C 32 18, 18 22, 6 16
+                 C -4 22, -18 20, -24 14 Z" />
+        
+        <g fill="#70D6FF" stroke="#3B9ED9" stroke-width="1.4" stroke-linejoin="round">
+          <path d="M -18 24 C -22 30, -23 35, -19 36 C -15 37, -14 31, -18 24 Z" />
+          <path d="M 0 26 C -4 32, -5 37, -1 38 C 3 39, 4 33, 0 26 Z" />
+          <path d="M 18 24 C 14 30, 13 35, 17 36 C 21 37, 22 31, 18 24 Z" />
+        </g>
+      </g>
+
+      
+      <g transform="translate(46, 156) rotate(-10)" stroke="#F59CE8" stroke-width="1.6" fill="none" opacity="0.92">
+        <line x1="0" y1="-24" x2="0" y2="24" />
+        <line x1="-24" y1="0" x2="24" y2="0" />
+        <line x1="-17" y1="-17" x2="17" y2="17" />
+        <line x1="-17" y1="17" x2="17" y2="-17" />
+        <polygon points="0,-7 5,-5 7,0 5,5 0,7 -5,5 -7,0 -5,-5" />
+        <polygon points="0,-14 10,-10 14,0 10,10 0,14 -10,10 -14,0 -10,-10" />
+        <polygon points="0,-21 15,-15 21,0 15,15 0,21 -15,15 -21,0 -15,-15" />
+      </g>
+
+      
+      <g transform="translate(108, 224) rotate(-25)" opacity="0.92">
+        <g fill="#8475F5" stroke="#5B4CC9" stroke-width="1.6" stroke-linejoin="round">
+          <path d="M -15 -10 C -27 -18, -32 -29, -26 -35 C -23 -31, -23 -23, -12 -14 Z" />
+          <path d="M -18 -2 C -32 -5, -39 -15, -35 -23 C -32 -19, -29 -11, -17 -5 Z" />
+          <path d="M -18 7 C -32 7, -40 2, -40 -7 C -35 -4, -30 2, -17 3 Z" />
+          <path d="M -14 14 C -26 19, -30 29, -25 35 C -22 30, -20 22, -11 17 Z" />
+          <path d="M 15 -10 C 27 -18, 32 -29, 26 -35 C 23 -31, 23 -23, 12 -14 Z" />
+          <path d="M 18 -2 C 32 -5, 39 -15, 35 -23 C 32 -19, 29 -11, 17 -5 Z" />
+          <path d="M 18 7 C 32 7, 40 2, 40 -7 C 35 -4, 30 2, 17 3 Z" />
+          <path d="M 14 14 C 26 19, 30 29, 25 35 C 22 30, 20 22, 11 17 Z" />
+        </g>
+        <circle cx="0" cy="3" r="19" fill="#9285FF" stroke="#5B4CC9" stroke-width="1.8" />
+        <circle cx="0" cy="-15" r="9.5" fill="#9285FF" stroke="#5B4CC9" stroke-width="1.8" />
+        <path d="M -3.5 -23 Q -5 -29, -1.5 -31 M 3.5 -23 Q 5 -29, 1.5 -31" fill="none" stroke="#5B4CC9" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+
+      
+      <g transform="translate(226, 238) rotate(8)" stroke="#F59CE8" stroke-width="1.8" fill="none" opacity="0.92">
+        <line x1="0" y1="-34" x2="0" y2="34" />
+        <line x1="-34" y1="0" x2="34" y2="0" />
+        <line x1="-24" y1="-24" x2="24" y2="24" />
+        <line x1="-24" y1="24" x2="24" y2="-24" />
+        <polygon points="0,-10 7,-7 10,0 7,7 0,10 -7,7 -10,0 -7,-7" />
+        <polygon points="0,-20 14,-14 20,0 14,14 0,20 -14,14 -20,0 -14,-14" />
+        <polygon points="0,-30 21,-21 30,0 21,21 0,30 -21,21 -30,0 -21,-21" />
+      </g>
+    </pattern>
+  </defs>
+
+  
+  
+  <rect x="0" y="0" width="1120" height="620" fill="#FA87F5" />
+
+  
+  <path fill="#F272ED" d="M 0 368
+           C 145 342, 275 405, 440 398
+           C 610 390, 745 335, 925 362
+           C 1015 376, 1075 392, 1120 395
+           L 1120 620 L 0 620 Z" />
+
+  
+  <path fill="#E85EE3" d="M 0 478
+           C 175 452, 330 508, 525 496
+           C 720 484, 905 448, 1120 485
+           L 1120 620 L 0 620 Z" />
+
+  
+  <rect x="0" y="0" width="1120" height="620" fill="url(#itsyBitsySpiderPattern)" />
+</svg>

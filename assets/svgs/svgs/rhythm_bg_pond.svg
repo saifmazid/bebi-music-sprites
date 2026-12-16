@@ -1,0 +1,246 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="100%" height="100%">
+  <defs>
+    
+    <g id="duckling-yellow">
+      <path fill="#FCE858" stroke="#E0B624" stroke-width="2.2" stroke-linejoin="round" d="M -22 -14
+               C -22 -30, -6 -40, 10 -36
+               C 24 -32, 30 -18, 24 -6
+               C 20 2, 16 4, 22 6
+               C 32 8, 42 4, 50 -2
+               C 48 6, 44 10, 52 12
+               C 48 28, 30 38, 8 38
+               C -14 38, -28 24, -24 6
+               C -22 0, -18 -2, -24 -4
+               C -34 -6, -40 -10, -36 -14
+               C -32 -16, -24 -14, -22 -14 Z" />
+    </g>
+
+    
+    <g id="duckling-green">
+      <path fill="#A6E36B" stroke="#76BA3E" stroke-width="2" stroke-linejoin="round" d="M 14 -9
+               C 14 -19, 4 -25, -6 -23
+               C -15 -20, -19 -11, -15 -4
+               C -12 1, -10 2, -14 4
+               C -20 5, -27 2, -32 -1
+               C -31 4, -28 6, -33 8
+               C -30 18, -19 24, -5 24
+               C 9 24, 18 15, 15 4
+               C 14 0, 11 -1, 15 -2
+               C 22 -4, 26 -6, 23 -9
+               C 20 -10, 15 -9, 14 -9 Z" />
+    </g>
+
+    
+    <g id="lilypad-lime">
+      <path fill="#B8F06B" stroke="#85C736" stroke-width="2.2" stroke-linejoin="round" d="M -34 -8
+               C -28 -26, -8 -36, 12 -32
+               C 30 -28, 40 -10, 36 10
+               C 32 28, 12 38, -8 34
+               C -24 30, -34 18, -36 4
+               L -4 0 Z" />
+      
+      <g stroke="#85C736" stroke-width="1.8" stroke-linecap="round">
+        <line x1="-4" y1="0" x2="-12" y2="-18" />
+        <line x1="-4" y1="0" x2="14" y2="-14" />
+        <line x1="-4" y1="0" x2="18" y2="6" />
+        <line x1="-4" y1="0" x2="2" y2="20" />
+        <line x1="-4" y1="0" x2="-16" y2="14" />
+      </g>
+    </g>
+
+    
+    <g id="lilypad-mint">
+      <path fill="#6EE89E" stroke="#3BB870" stroke-width="2" stroke-linejoin="round" d="M 8 -28
+               C 24 -24, 34 -8, 30 10
+               C 26 26, 8 34, -8 30
+               C -24 26, -34 10, -30 -8
+               C -26 -22, -14 -30, -2 -30
+               L 0 0 Z" />
+      
+      <g stroke="#3BB870" stroke-width="1.6" stroke-linecap="round">
+        <line x1="0" y1="0" x2="16" y2="-10" />
+        <line x1="0" y1="0" x2="14" y2="12" />
+        <line x1="0" y1="0" x2="-4" y2="18" />
+        <line x1="0" y1="0" x2="-16" y2="6" />
+        <line x1="0" y1="0" x2="-12" y2="-14" />
+      </g>
+    </g>
+
+    
+    <g id="lilypad-tiny">
+      <path fill="#DDF05B" stroke="#A6BF28" stroke-width="1.8" stroke-linejoin="round" d="M 4 -18
+               C 15 -15, 21 -5, 18 6
+               C 15 16, 5 21, -5 18
+               C -15 15, -21 5, -18 -5
+               C -16 -14, -9 -19, -1 -19
+               L 0 0 Z" />
+      <g stroke="#A6BF28" stroke-width="1.4" stroke-linecap="round">
+        <line x1="0" y1="0" x2="10" y2="-6" />
+        <line x1="0" y1="0" x2="8" y2="8" />
+        <line x1="0" y1="0" x2="-6" y2="9" />
+        <line x1="0" y1="0" x2="-9" y2="-4" />
+      </g>
+    </g>
+
+    
+    <g id="clover-yellow">
+      <path fill="#FCF2A8" stroke="#E0C438" stroke-width="1.8" stroke-linejoin="round" d="M 0 -6
+               C -8 -14, -22 -14, -22 -2
+               C -22 4, -14 6, -12 6
+               C -14 6, -22 8, -22 14
+               C -22 26, -8 26, 0 18
+               C 8 26, 22 26, 22 14
+               C 22 8, 14 6, 12 6
+               C 14 6, 22 4, 22 -2
+               C 22 -14, 8 -14, 0 -6 Z" transform="translate(0, -6)" />
+      
+      <g stroke="#E0C438" stroke-width="1.5" stroke-linecap="round">
+        <line x1="0" y1="-9" x2="0" y2="9" />
+        <line x1="-9" y1="0" x2="9" y2="0" />
+        <line x1="-6" y1="-6" x2="6" y2="6" />
+        <line x1="-6" y1="6" x2="6" y2="-6" />
+      </g>
+    </g>
+
+    
+    <g id="clover-mint">
+      <path fill="#E3F7D8" stroke="#B5D9A6" stroke-width="2" stroke-linejoin="round" d="M 0 -9
+               C -12 -22, -32 -22, -32 -3
+               C -32 6, -20 9, -18 9
+               C -20 9, -32 12, -32 21
+               C -32 40, -12 40, 0 27
+               C 12 40, 32 40, 32 21
+               C 32 12, 20 9, 18 9
+               C 20 9, 32 6, 32 -3
+               C 32 -22, 12 -22, 0 -9 Z" transform="translate(0, -9)" />
+      
+      <g stroke="#B5D9A6" stroke-width="1.8" stroke-linecap="round">
+        <line x1="0" y1="-12" x2="0" y2="12" />
+        <line x1="-12" y1="0" x2="12" y2="0" />
+        <line x1="-8" y1="-8" x2="8" y2="8" />
+        <line x1="-8" y1="8" x2="8" y2="-8" />
+      </g>
+    </g>
+  </defs>
+
+  
+  
+  <rect x="0" y="0" width="1120" height="620" fill="#FCEBA8" />
+
+  
+  <path fill="#FABA63" d="M 0 385
+           C 145 340, 275 425, 435 415
+           C 595 405, 725 335, 895 345
+           C 1015 352, 1075 378, 1120 372
+           L 1120 620 L 0 620 Z" />
+
+  
+  <path fill="#F5A345" d="M 0 535
+           C 165 495, 305 585, 485 575
+           C 665 565, 795 495, 965 502
+           C 1040 506, 1085 524, 1120 518
+           L 1120 620 L 0 620 Z" />
+
+  
+  <g fill="#FFF9DB" opacity="0.85">
+    <circle cx="144" cy="18" r="6" />
+    <circle cx="332" cy="16" r="7.5" />
+    <circle cx="524" cy="18" r="6" />
+    <circle cx="712" cy="16" r="7.5" />
+    <circle cx="904" cy="18" r="6" />
+    <circle cx="1092" cy="16" r="7.5" />
+
+    <circle cx="164" cy="108" r="5" />
+    <circle cx="186" cy="102" r="7" />
+    <circle cx="544" cy="108" r="5" />
+    <circle cx="566" cy="102" r="7" />
+    <circle cx="924" cy="108" r="5" />
+    <circle cx="946" cy="102" r="7" />
+
+    <circle cx="18" cy="158" r="6" />
+    <circle cx="296" cy="242" r="7" />
+    <circle cx="318" cy="256" r="6" />
+    <circle cx="362" cy="196" r="4.5" />
+    <circle cx="398" cy="158" r="6" />
+    <circle cx="676" cy="242" r="7" />
+    <circle cx="698" cy="256" r="6" />
+    <circle cx="742" cy="196" r="4.5" />
+    <circle cx="778" cy="158" r="6" />
+    <circle cx="1056" cy="242" r="7" />
+    <circle cx="1078" cy="256" r="6" />
+
+    <circle cx="154" cy="322" r="7.5" />
+    <circle cx="534" cy="322" r="7.5" />
+    <circle cx="914" cy="322" r="7.5" />
+
+    <circle cx="18" cy="404" r="5" />
+    <circle cx="212" cy="442" r="6.5" />
+    <circle cx="334" cy="468" r="8.5" />
+    <circle cx="398" cy="404" r="5" />
+    <circle cx="592" cy="442" r="6.5" />
+    <circle cx="714" cy="468" r="8.5" />
+    <circle cx="778" cy="404" r="5" />
+    <circle cx="972" cy="442" r="6.5" />
+    <circle cx="1094" cy="468" r="8.5" />
+
+    <circle cx="164" cy="542" r="5" />
+    <circle cx="186" cy="536" r="7" />
+    <circle cx="544" cy="542" r="5" />
+    <circle cx="566" cy="536" r="7" />
+    <circle cx="924" cy="542" r="5" />
+    <circle cx="946" cy="536" r="7" />
+
+    <circle cx="132" cy="606" r="6" />
+    <circle cx="512" cy="606" r="6" />
+    <circle cx="892" cy="606" r="6" />
+  </g>
+
+  
+  <use href="#duckling-yellow" transform="translate(64, 82)" />
+  <use href="#clover-yellow" transform="translate(208, 42) rotate(12)" />
+  <use href="#lilypad-lime" transform="translate(306, 128)" />
+
+  <use href="#duckling-yellow" transform="translate(444, 82)" />
+  <use href="#clover-yellow" transform="translate(588, 42) rotate(12)" />
+  <use href="#lilypad-lime" transform="translate(686, 128)" />
+
+  <use href="#duckling-yellow" transform="translate(824, 82)" />
+  <use href="#clover-yellow" transform="translate(968, 42) rotate(12)" />
+  <use href="#lilypad-lime" transform="translate(1066, 128)" />
+
+  
+  <use href="#duckling-green" transform="translate(42, 238)" />
+  <use href="#clover-mint" transform="translate(184, 206) rotate(-14)" />
+
+  <use href="#duckling-green" transform="translate(422, 238)" />
+  <use href="#clover-mint" transform="translate(564, 206) rotate(-14)" />
+
+  <use href="#duckling-green" transform="translate(802, 238)" />
+  <use href="#clover-mint" transform="translate(944, 206) rotate(-14)" />
+
+  
+  <use href="#lilypad-tiny" transform="translate(48, 362)" />
+  <use href="#lilypad-mint" transform="translate(116, 384)" />
+  <use href="#duckling-yellow" transform="translate(274, 342) scale(1.22)" />
+
+  <use href="#lilypad-tiny" transform="translate(428, 362)" />
+  <use href="#lilypad-mint" transform="translate(496, 384)" />
+  <use href="#duckling-yellow" transform="translate(654, 342) scale(1.22)" />
+
+  <use href="#lilypad-tiny" transform="translate(808, 362)" />
+  <use href="#lilypad-mint" transform="translate(876, 384)" />
+  <use href="#duckling-yellow" transform="translate(1034, 342) scale(1.22)" />
+
+  
+  <use href="#duckling-yellow" transform="translate(64, 542)" />
+  <use href="#clover-yellow" transform="translate(208, 502) rotate(12)" />
+  <use href="#lilypad-lime" transform="translate(306, 588)" />
+
+  <use href="#duckling-yellow" transform="translate(444, 542)" />
+  <use href="#clover-yellow" transform="translate(588, 502) rotate(12)" />
+  <use href="#lilypad-lime" transform="translate(686, 588)" />
+
+  <use href="#duckling-yellow" transform="translate(824, 542)" />
+  <use href="#clover-yellow" transform="translate(968, 502) rotate(12)" />
+  <use href="#lilypad-lime" transform="translate(1066, 588)" />
+</svg>

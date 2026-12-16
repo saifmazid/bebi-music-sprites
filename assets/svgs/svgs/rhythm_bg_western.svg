@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="100%" height="100%">
+  <defs>
+    
+    <g id="horseshoe-rose">
+      <path fill="#E89E8E" stroke="#B86B68" stroke-width="2.2" stroke-linejoin="round" d="M -22 -30
+               C -36 -20, -44 -2, -40 16
+               C -36 34, -18 44, 0 44
+               C 18 44, 36 34, 40 16
+               C 44 -2, 36 -20, 22 -30
+               C 16 -34, 10 -28, 12 -22
+               C 22 -14, 26 -2, 24 10
+               C 22 22, 12 28, 0 28
+               C -12 28, -22 22, -24 10
+               C -26 -2, -22 -14, -12 -22
+               C -10 -28, -16 -34, -22 -30 Z" />
+      
+      <circle cx="-30" cy="4" r="3.2" fill="#D48274" stroke="#B86B68" stroke-width="1.4" />
+      <circle cx="-24" cy="22" r="3.2" fill="#D48274" stroke="#B86B68" stroke-width="1.4" />
+      <circle cx="-8" cy="34" r="3.2" fill="#D48274" stroke="#B86B68" stroke-width="1.4" />
+      <circle cx="8" cy="34" r="3.2" fill="#D48274" stroke="#B86B68" stroke-width="1.4" />
+      <circle cx="24" cy="22" r="3.2" fill="#D48274" stroke="#B86B68" stroke-width="1.4" />
+      <circle cx="30" cy="4" r="3.2" fill="#D48274" stroke="#B86B68" stroke-width="1.4" />
+    </g>
+
+    
+    <g id="horseshoe-tan">
+      <path fill="#D99B66" stroke="#A66B3E" stroke-width="2.2" stroke-linejoin="round" d="M -22 -30
+               C -36 -20, -44 -2, -40 16
+               C -36 34, -18 44, 0 44
+               C 18 44, 36 34, 40 16
+               C 44 -2, 36 -20, 22 -30
+               C 16 -34, 10 -28, 12 -22
+               C 22 -14, 26 -2, 24 10
+               C 22 22, 12 28, 0 28
+               C -12 28, -22 22, -24 10
+               C -26 -2, -22 -14, -12 -22
+               C -10 -28, -16 -34, -22 -30 Z" />
+      <circle cx="-30" cy="4" r="3.2" fill="#C48452" stroke="#A66B3E" stroke-width="1.4" />
+      <circle cx="-24" cy="22" r="3.2" fill="#C48452" stroke="#A66B3E" stroke-width="1.4" />
+      <circle cx="-8" cy="34" r="3.2" fill="#C48452" stroke="#A66B3E" stroke-width="1.4" />
+      <circle cx="8" cy="34" r="3.2" fill="#C48452" stroke="#A66B3E" stroke-width="1.4" />
+      <circle cx="24" cy="22" r="3.2" fill="#C48452" stroke="#A66B3E" stroke-width="1.4" />
+      <circle cx="30" cy="4" r="3.2" fill="#C48452" stroke="#A66B3E" stroke-width="1.4" />
+    </g>
+
+    
+    <g id="sheriff-star">
+      <polygon points="0,-34 9,-12 32,-12 14,3 22,26 0,13 -22,26 -14,3 -32,-12 -9,-12" fill="#F7F26B" stroke="#D1C22E" stroke-width="2" stroke-linejoin="round" />
+      
+      <circle cx="0" cy="-35" r="3.2" fill="#F7F26B" stroke="#D1C22E" stroke-width="1.4" />
+      <circle cx="33" cy="-12" r="3.2" fill="#F7F26B" stroke="#D1C22E" stroke-width="1.4" />
+      <circle cx="23" cy="27" r="3.2" fill="#F7F26B" stroke="#D1C22E" stroke-width="1.4" />
+      <circle cx="-23" cy="27" r="3.2" fill="#F7F26B" stroke="#D1C22E" stroke-width="1.4" />
+      <circle cx="-33" cy="-12" r="3.2" fill="#F7F26B" stroke="#D1C22E" stroke-width="1.4" />
+    </g>
+
+    
+    <g id="cactus">
+      <path fill="#E3D95B" stroke="#B8A82E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M -7 26
+               L -7 -16
+               C -7 -24, 7 -24, 7 -16
+               L 7 2
+               L 14 2
+               C 16 2, 18 0, 18 -2
+               L 18 -14
+               C 18 -20, 28 -20, 28 -14
+               L 28 2
+               C 28 10, 22 14, 14 14
+               L 7 14
+               L 7 26
+               C 7 31, -7 31, -7 26 Z" />
+      
+      <path fill="#E3D95B" stroke="#B8A82E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M -7 6
+               L -15 6
+               C -22 6, -26 2, -26 -5
+               L -26 -10
+               C -26 -15, -17 -15, -17 -10
+               L -17 -5
+               C -17 -3, -15 -2, -13 -2
+               L -7 -2 Z" />
+    </g>
+
+    
+    <g id="cowboy-hat">
+      
+      <path fill="#E8C078" stroke="#B58945" stroke-width="2" stroke-linejoin="round" d="M -22 -4
+               C -22 -18, -10 -24, 0 -18
+               C 10 -24, 22 -18, 22 -4
+               L 24 6
+               L -24 6 Z" />
+      
+      <path fill="#E8C078" stroke="#B58945" stroke-width="2" stroke-linejoin="round" d="M -24 4
+               C -40 4, -46 14, -36 22
+               C -26 28, -4 24, 16 18
+               C 32 13, 44 6, 42 -2
+               C 40 -8, 30 -6, 26 2
+               C 14 10, -10 12, -24 4 Z" />
+    </g>
+  </defs>
+
+  
+  
+  <rect x="0" y="0" width="1120" height="620" fill="#FA9E73" />
+
+  
+  <path fill="#FA6B3E" d="M 0 388
+           C 110 342, 235 422, 385 415
+           C 535 408, 665 335, 835 338
+           C 975 340, 1055 375, 1120 368
+           L 1120 620 L 0 620 Z" />
+
+  
+  <path fill="#F25B30" d="M 0 538
+           C 155 495, 295 585, 475 578
+           C 655 570, 785 495, 955 502
+           C 1035 505, 1085 522, 1120 518
+           L 1120 620 L 0 620 Z" />
+
+  
+  <g fill="#C95E38" opacity="0.68">
+    <circle cx="176" cy="24" r="5" />
+    <circle cx="562" cy="24" r="5" />
+    <circle cx="944" cy="24" r="5" />
+
+    <circle cx="132" cy="148" r="6" />
+    <circle cx="318" cy="214" r="7.5" />
+    <circle cx="348" cy="222" r="5.5" />
+    <circle cx="518" cy="148" r="6" />
+    <circle cx="702" cy="214" r="7.5" />
+    <circle cx="732" cy="222" r="5.5" />
+    <circle cx="904" cy="148" r="6" />
+    <circle cx="1086" cy="214" r="7.5" />
+
+    <circle cx="18" cy="224" r="7.5" />
+    <circle cx="48" cy="196" r="5.5" />
+    <circle cx="404" cy="224" r="7.5" />
+    <circle cx="434" cy="196" r="5.5" />
+    <circle cx="788" cy="224" r="7.5" />
+    <circle cx="818" cy="196" r="5.5" />
+
+    <circle cx="212" cy="306" r="6" />
+    <circle cx="596" cy="306" r="6" />
+    <circle cx="980" cy="306" r="6" />
+
+    <circle cx="24" cy="404" r="7" />
+    <circle cx="52" cy="406" r="4.5" />
+    <circle cx="256" cy="426" r="4" />
+    <circle cx="408" cy="404" r="7" />
+    <circle cx="436" cy="406" r="4.5" />
+    <circle cx="640" cy="426" r="4" />
+    <circle cx="792" cy="404" r="7" />
+    <circle cx="820" cy="406" r="4.5" />
+    <circle cx="1024" cy="426" r="4" />
+
+    <circle cx="168" cy="478" r="5.5" />
+    <circle cx="552" cy="478" r="5.5" />
+    <circle cx="936" cy="478" r="5.5" />
+
+    <circle cx="136" cy="596" r="6" />
+    <circle cx="520" cy="596" r="6" />
+    <circle cx="904" cy="596" r="6" />
+  </g>
+
+  
+  <use href="#horseshoe-rose" transform="translate(56, 72) rotate(-22)" />
+  <use href="#cactus" transform="translate(182, 56) rotate(14)" />
+  <use href="#sheriff-star" transform="translate(274, 114) rotate(8)" />
+
+  <use href="#horseshoe-rose" transform="translate(442, 72) rotate(-22)" />
+  <use href="#cactus" transform="translate(568, 56) rotate(14)" />
+  <use href="#sheriff-star" transform="translate(658, 114) rotate(8)" />
+
+  <use href="#horseshoe-rose" transform="translate(826, 72) rotate(-22)" />
+  <use href="#cactus" transform="translate(952, 56) rotate(14)" />
+  <use href="#sheriff-star" transform="translate(1042, 114) rotate(8)" />
+
+  
+  <use href="#cactus" transform="translate(74, 218) scale(0.72) rotate(-32)" />
+  <use href="#cowboy-hat" transform="translate(194, 202) rotate(-18)" />
+
+  <use href="#cactus" transform="translate(458, 218) scale(0.72) rotate(-32)" />
+  <use href="#cowboy-hat" transform="translate(578, 202) rotate(-18)" />
+
+  <use href="#cactus" transform="translate(842, 218) scale(0.72) rotate(-32)" />
+  <use href="#cowboy-hat" transform="translate(962, 202) rotate(-18)" />
+
+  
+  <use href="#horseshoe-tan" transform="translate(314, 336) rotate(32)" />
+  <use href="#horseshoe-rose" transform="translate(422, 336) scale(0.54) rotate(-28)" />
+  <use href="#sheriff-star" transform="translate(134, 376) rotate(12)" />
+
+  <use href="#horseshoe-tan" transform="translate(698, 336) rotate(32)" />
+  <use href="#horseshoe-rose" transform="translate(806, 336) scale(0.54) rotate(-28)" />
+  <use href="#sheriff-star" transform="translate(518, 376) rotate(12)" />
+
+  <use href="#horseshoe-tan" transform="translate(1082, 336) rotate(32)" />
+  <use href="#sheriff-star" transform="translate(902, 376) rotate(12)" />
+
+  
+  <use href="#horseshoe-rose" transform="translate(56, 536) rotate(-22)" />
+  <use href="#cactus" transform="translate(182, 520) rotate(14)" />
+  <use href="#sheriff-star" transform="translate(274, 578) rotate(8)" />
+
+  <use href="#horseshoe-rose" transform="translate(442, 536) rotate(-22)" />
+  <use href="#cactus" transform="translate(568, 520) rotate(14)" />
+  <use href="#sheriff-star" transform="translate(658, 578) rotate(8)" />
+
+  <use href="#horseshoe-rose" transform="translate(826, 536) rotate(-22)" />
+  <use href="#cactus" transform="translate(952, 520) rotate(14)" />
+  <use href="#sheriff-star" transform="translate(1042, 578) rotate(8)" />
+</svg>

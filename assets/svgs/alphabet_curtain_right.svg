@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 620" width="100%" height="100%">
+  <defs>
+    
+    <linearGradient id="curtainRightGrad" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#141E47" />
+      <stop offset="20%" stop-color="#192557" />
+      <stop offset="40%" stop-color="#121B42" />
+      <stop offset="60%" stop-color="#1C2B63" />
+      <stop offset="75%" stop-color="#141E47" />
+      <stop offset="90%" stop-color="#233575" />
+      <stop offset="100%" stop-color="#101838" />
+    </linearGradient>
+
+    
+    <linearGradient id="valanceGradR" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1F306D" />
+      <stop offset="100%" stop-color="#0E1533" />
+    </linearGradient>
+  </defs>
+
+  
+  <path fill="url(#curtainRightGrad)" d="M 160 0
+           L 10 0
+           C 18 60, 26 140, 22 220
+           C 18 300, 5 380, 10 460
+           C 15 540, 25 590, 18 620
+           L 160 620 Z" />
+
+  
+  <g opacity="0.35">
+    <path d="M 132 0 C 138 150, 136 350, 138 620" stroke="#4862BF" stroke-width="6" fill="none" stroke-linecap="round" />
+    <path d="M 128 0 C 134 150, 132 350, 134 620" stroke="#0A0F26" stroke-width="4" fill="none" stroke-linecap="round" />
+    
+    <path d="M 100 0 C 106 180, 102 380, 105 620" stroke="#4862BF" stroke-width="7" fill="none" stroke-linecap="round" />
+    <path d="M 95 0 C 101 180, 97 380, 100 620" stroke="#0A0F26" stroke-width="4" fill="none" stroke-linecap="round" />
+
+    <path d="M 66 0 C 72 160, 68 400, 71 620" stroke="#4862BF" stroke-width="6" fill="none" stroke-linecap="round" />
+    <path d="M 62 0 C 68 160, 64 400, 67 620" stroke="#0A0F26" stroke-width="4" fill="none" stroke-linecap="round" />
+
+    <path d="M 34 0 C 40 190, 38 410, 42 620" stroke="#4862BF" stroke-width="5" fill="none" stroke-linecap="round" />
+    <path d="M 30 0 C 36 190, 34 410, 38 620" stroke="#0A0F26" stroke-width="4" fill="none" stroke-linecap="round" />
+  </g>
+
+  
+  <path fill="url(#valanceGradR)" stroke="#0E1533" stroke-width="2" d="M 160 0 L 10 0 C 20 22, 45 36, 70 32 C 95 36, 120 40, 160 28 Z" />
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 500" width="100%" height="100%">
+  <defs>
+    
+    <linearGradient id="woodOuter" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8C5C32" />
+      <stop offset="50%" stop-color="#734720" />
+      <stop offset="100%" stop-color="#543011" />
+    </linearGradient>
+
+    
+    <linearGradient id="woodInner" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#B37D49" />
+      <stop offset="50%" stop-color="#9C6635" />
+      <stop offset="100%" stop-color="#7A4B21" />
+    </linearGradient>
+
+    
+    <linearGradient id="boardSurface" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FAF6EA" />
+      <stop offset="100%" stop-color="#EBE3CE" />
+    </linearGradient>
+
+    
+    <filter id="boardShadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#0E1A2B" flood-opacity="0.25" />
+    </filter>
+  </defs>
+
+  
+  <g filter="url(#boardShadow)">
+    
+    <rect x="10" y="10" width="860" height="480" rx="28" fill="url(#woodOuter)" stroke="#4A2508" stroke-width="3" />
+
+    
+    <rect x="22" y="22" width="836" height="456" rx="20" fill="url(#woodInner)" stroke="#593210" stroke-width="2" />
+
+    
+    <rect x="36" y="36" width="808" height="428" rx="14" fill="#6E401A" />
+
+    
+    <rect x="42" y="42" width="796" height="416" rx="11" fill="url(#boardSurface)" stroke="#D6C6A5" stroke-width="2" />
+
+    
+    <rect x="44" y="44" width="792" height="412" rx="9" fill="none" stroke="#C7B693" stroke-width="1.5" opacity="0.6" />
+  </g>
+</svg>

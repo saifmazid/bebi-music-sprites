@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="100%" height="100%">
+  <defs>
+    
+    <pattern id="festiveWinterPattern" x="0" y="0" width="380" height="310" patternUnits="userSpaceOnUse">
+      
+      <g fill="#FFFFFF" opacity="0.92">
+        <circle cx="95" cy="118" r="7" />
+        <circle cx="242" cy="126" r="8" />
+        <circle cx="348" cy="116" r="7" />
+        <circle cx="102" cy="296" r="7" />
+        <circle cx="255" cy="292" r="7" />
+      </g>
+
+      
+      <g transform="translate(178, 62)" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" opacity="0.95">
+        
+        <line x1="0" y1="-44" x2="0" y2="44" />
+        <line x1="-38" y1="-22" x2="38" y2="22" />
+        <line x1="-38" y1="22" x2="38" y2="-22" />
+        
+        <polyline points="-12,-32 0,-20 12,-32" fill="none" />
+        <polyline points="-12,32 0,20 12,32" fill="none" />
+        <polyline points="-33,-7 -17,-10 -22,-26" fill="none" />
+        <polyline points="33,7 17,10 22,26" fill="none" />
+        <polyline points="-22,26 -17,10 -33,7" fill="none" />
+        <polyline points="22,-26 17,-10 33,-7" fill="none" />
+        
+        <polygon points="0,-11 9.5,-5.5 9.5,5.5 0,11 -9.5,5.5 -9.5,-5.5" fill="none" stroke-width="4" />
+      </g>
+
+      
+      <g transform="translate(36, 134)" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" opacity="0.95">
+        <line x1="0" y1="-34" x2="0" y2="34" />
+        <line x1="-29.5" y1="-17" x2="29.5" y2="17" />
+        <line x1="-29.5" y1="17" x2="29.5" y2="-17" />
+        <polyline points="-9,-25 0,-16 9,-25" fill="none" />
+        <polyline points="-9,25 0,16 9,25" fill="none" />
+        <polyline points="-26,-6 -14,-8 -17,-20" fill="none" />
+        <polyline points="26,6 14,8 17,20" fill="none" />
+        <polyline points="-17,20 -14,8 -26,6" fill="none" />
+        <polyline points="17,-20 14,-8 26,-6" fill="none" />
+      </g>
+
+      
+      <g transform="translate(312, 26) rotate(-28)">
+        
+        <circle cx="0" cy="24" r="9.5" fill="#F2BA16" stroke="#C98D08" stroke-width="1.8" />
+        
+        <circle cx="0" cy="-28" r="6" fill="none" stroke="#D9A00B" stroke-width="4" />
+        
+        <path fill="#FFF038" stroke="#D9A00B" stroke-width="2" stroke-linejoin="round" d="M -22 -12
+                 C -22 -24, 22 -24, 22 -12
+                 C 22 4, 34 10, 36 18
+                 C 37 23, 22 26, 0 26
+                 C -22 26, -37 23, -36 18
+                 C -34 10, -22 4, -22 -12 Z" />
+        
+        <path fill="#FFF999" stroke="none" d="M -14 -12 C -14 -18, -6 -19, -4 -14 C -4 -4, -12 4, -18 12 C -21 10, -14 0, -14 -12 Z" />
+      </g>
+
+      
+      <g transform="translate(168, 224) rotate(-25)">
+        
+        <circle cx="0" cy="30" r="11.5" fill="#F2BA16" stroke="#C98D08" stroke-width="2" />
+        
+        <circle cx="0" cy="-34" r="7" fill="none" stroke="#D9A00B" stroke-width="4.5" />
+        
+        <path fill="#FFF038" stroke="#D9A00B" stroke-width="2.2" stroke-linejoin="round" d="M -27 -15
+                 C -27 -30, 27 -30, 27 -15
+                 C 27 5, 42 12, 44 22
+                 C 45 28, 27 32, 0 32
+                 C -27 32, -45 28, -44 22
+                 C -42 12, -27 5, -27 -15 Z" />
+        
+        <path fill="#FFF999" stroke="none" d="M -17 -14 C -17 -22, -7 -23, -5 -17 C -5 -5, -15 5, -22 15 C -26 12, -17 0, -17 -14 Z" />
+      </g>
+
+      
+      <g transform="translate(34, 48)">
+        <path fill="#FFAEBE" stroke="#E0758E" stroke-width="1.8" stroke-linejoin="round" d="M -14 -38
+                 C 4 -34, 16 -22, 12 -10
+                 C 8 0, -12 2, -16 14
+                 C -20 26, -6 40, 14 36
+                 C 22 34, 26 24, 20 18
+                 C 15 13, 6 16, 8 22
+                 C 10 27, 4 30, -3 27
+                 C -11 23, -10 12, -2 7
+                 C 10 0, 24 -4, 22 -20
+                 C 20 -34, 4 -44, -14 -38 Z" />
+        
+        <path fill="#F2859E" stroke="none" d="M -12 12 C -6 6, 6 4, 12 -2 C 8 6, -4 10, -12 12 Z" />
+      </g>
+
+      
+      <g transform="translate(292, 262) rotate(12)">
+        <path fill="#FFAEBE" stroke="#E0758E" stroke-width="1.8" stroke-linejoin="round" d="M -14 -38
+                 C 4 -34, 16 -22, 12 -10
+                 C 8 0, -12 2, -16 14
+                 C -20 26, -6 40, 14 36
+                 C 22 34, 26 24, 20 18
+                 C 15 13, 6 16, 8 22
+                 C 10 27, 4 30, -3 27
+                 C -11 23, -10 12, -2 7
+                 C 10 0, 24 -4, 22 -20
+                 C 20 -34, 4 -44, -14 -38 Z" />
+      </g>
+
+      
+      <g transform="translate(174, 134)">
+        <path fill="#FFE4AD" stroke="#D9A55B" stroke-width="1.8" stroke-linejoin="round" d="M -22 10
+                 C -12 22, 10 22, 18 8
+                 C 24 -4, 16 -18, 4 -18
+                 C -6 -18, -12 -8, -6 0
+                 C -1 6, 8 4, 10 -2
+                 C 6 2, 0 1, -2 -4
+                 C -5 -9, 0 -13, 5 -12
+                 C 12 -10, 14 0, 8 7
+                 C 1 15, -12 14, -22 10 Z" />
+        
+        <path fill="#FFE4AD" stroke="#D9A55B" stroke-width="1.6" d="M 16 -6 C 24 -10, 30 -18, 32 -24 C 26 -20, 20 -14, 14 -10 Z" />
+      </g>
+
+      
+      <g transform="translate(76, 226) rotate(-18)">
+        
+        <path fill="#FFA8BA" stroke="#D96B84" stroke-width="1.8" stroke-linejoin="round" d="M -6 6 L -24 34 L -12 31 L -6 40 L 2 10 Z" />
+        <path fill="#FFA8BA" stroke="#D96B84" stroke-width="1.8" stroke-linejoin="round" d="M 6 6 L 24 34 L 12 31 L 6 40 L -2 10 Z" />
+        
+        <path fill="#FFC2CF" stroke="#D96B84" stroke-width="1.8" stroke-linejoin="round" d="M -4 -4 C -24 -24, -42 -14, -38 4 C -34 20, -16 14, -4 4 Z" />
+        
+        <path fill="#FFC2CF" stroke="#D96B84" stroke-width="1.8" stroke-linejoin="round" d="M 4 -4 C 24 -24, 42 -14, 38 4 C 34 20, 16 14, 4 4 Z" />
+        
+        <path d="M -8 0 L -24 -4 M 8 0 L 24 -4" stroke="#D96B84" stroke-width="1.6" stroke-linecap="round" />
+        
+        <rect x="-8" y="-8" width="16" height="16" rx="6" fill="#FF9EB3" stroke="#D96B84" stroke-width="1.8" />
+      </g>
+    </pattern>
+  </defs>
+
+  
+  
+  <rect x="0" y="0" width="1120" height="620" fill="#2CB5FF" />
+
+  
+  <path fill="#1EA6F5" d="M 0 368
+           C 145 342, 275 405, 440 398
+           C 610 390, 745 335, 925 362
+           C 1015 376, 1075 392, 1120 395
+           L 1120 620 L 0 620 Z" />
+
+  
+  <rect x="0" y="0" width="1120" height="620" fill="url(#festiveWinterPattern)" />
+</svg>
